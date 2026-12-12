@@ -62,7 +62,6 @@
         repeating-linear-gradient(0deg, rgba(180, 165, 142, 0.04) 0px, rgba(180, 165, 142, 0.04) 1px, transparent 1px, transparent 6px);
     }
 
-    /* Sticky Header & Navigation */
     .app-header {
       background: rgba(255, 253, 248, 0.97);
       border-bottom: 1px solid var(--border);
@@ -109,7 +108,7 @@
 
     .brand-title {
       font-family: var(--font-display);
-      font-size: 1.6rem;
+      font-size: 1.65rem;
       font-weight: 700;
       line-height: 1.1;
       color: var(--ink);
@@ -194,7 +193,6 @@
 
     .btn-sm { padding: 5px 10px; font-size: 0.76rem; border-radius: 8px; }
 
-    /* Navigation Tabs */
     .nav-tabs {
       display: flex;
       gap: 6px;
@@ -230,7 +228,6 @@
       box-shadow: var(--shadow-xs);
     }
 
-    /* Main Content & Cards */
     .main-wrap { padding: 20px 0 56px; }
     .tab-panel { display: none; }
     .tab-panel.active { display: block; }
@@ -258,7 +255,6 @@
       margin: 2px 0 0;
     }
 
-    /* Cottagecore Stitched Card */
     .cottage-card {
       background: var(--surface);
       border: 1.5px solid var(--border);
@@ -277,7 +273,6 @@
       pointer-events: none;
     }
 
-    /* Planner Grid */
     .planner-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(315px, 1fr));
@@ -394,7 +389,6 @@
 
     .dinner-tip-box strong { color: #3D2B0D; }
 
-    /* Recipes Grid */
     .filter-bar {
       display: flex;
       flex-wrap: wrap;
@@ -410,6 +404,29 @@
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(295px, 1fr));
       gap: 16px;
+    }
+
+    .recipe-group-section { margin-bottom: 26px; }
+
+    .recipe-group-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 8px;
+      margin-bottom: 14px;
+      border-bottom: 1.5px solid var(--border-strong);
+    }
+
+    .recipe-group-title {
+      font-family: var(--font-display);
+      font-size: 1.48rem;
+      font-weight: 700;
+      margin: 0;
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
     }
 
     .recipe-card {
@@ -487,7 +504,70 @@
       border-top: 1px solid var(--border);
     }
 
-    /* Tasks & Grocery */
+    .ing-section-card {
+      background: var(--surface-subtle);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      margin-bottom: 10px;
+    }
+
+    .ing-section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .ing-section-title-detail {
+      font-family: var(--font-display);
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin: 10px 0 4px;
+      border-bottom: 1px dashed var(--border-strong);
+      padding-bottom: 3px;
+    }
+
+    .recipe-card-preview-box {
+      border: 1.5px dashed var(--border-strong);
+      border-radius: 12px;
+      background: var(--surface-subtle);
+      padding: 10px;
+      text-align: center;
+    }
+
+    .recipe-card-preview-img {
+      max-width: 100%;
+      max-height: 220px;
+      border-radius: 8px;
+      object-fit: contain;
+      cursor: zoom-in;
+      border: 1px solid var(--border);
+    }
+
+    .lightbox-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(28, 22, 18, 0.86);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 95;
+    }
+    .lightbox-backdrop.open { display: flex; }
+
+    .lightbox-img {
+      max-width: 96vw;
+      max-height: 88vh;
+      border-radius: 12px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+      background: #FFFDF8;
+    }
+
     .stack-col { display: flex; flex-direction: column; gap: 16px; }
 
     .task-row, .grocery-row {
@@ -534,12 +614,11 @@
     }
 
     .qty-input {
-      width: 68px;
+      width: 72px;
       text-align: center;
       padding: 5px 6px;
     }
 
-    /* Calendar */
     .cal-controls {
       display: flex;
       flex-wrap: wrap;
@@ -599,7 +678,6 @@
     .cal-chip.prep { background: var(--primary-soft); border-color: var(--primary-border); }
     .cal-chip.night { background: var(--honey-soft); border-color: var(--honey-border); }
 
-    /* Settings Grid */
     .settings-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
@@ -636,7 +714,6 @@
       padding: 0 2px;
     }
 
-    /* Modals */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -647,7 +724,6 @@
       padding: 16px;
       z-index: 60;
     }
-
     .modal-backdrop.open { display: flex; }
 
     .modal-box {
@@ -656,7 +732,7 @@
       border: 1.5px solid var(--border-strong);
       border-radius: 18px;
       width: 100%;
-      max-width: 700px;
+      max-width: 720px;
       max-height: 88vh;
       overflow-y: auto;
       padding: 20px;
@@ -739,6 +815,17 @@
     }
     .toast-banner.show { opacity: 1; }
 
+    .fatal-error-box {
+      max-width: 560px;
+      margin: 48px auto;
+      background: #FFFDF8;
+      border: 2px solid #B86B5B;
+      border-radius: 16px;
+      padding: 24px;
+      color: #2F2821;
+      font-family: sans-serif;
+    }
+
     @media (max-width: 680px) {
       .form-grid-2 { grid-template-columns: 1fr; }
       .cal-month-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -771,14 +858,14 @@
         <button type="button" class="tab-btn active" data-tab="planner">1. Weekly Plan</button>
         <button type="button" class="tab-btn" data-tab="recipes">2. Recipes</button>
         <button type="button" class="tab-btn" data-tab="tasks">3. Tasks</button>
-        <button type="button" class="tab-btn" data-tab="shopping">4. Grocery &amp; Provisions</button>
+        <button type="button" class="tab-btn" data-tab="shopping">4. Shopping List</button>
         <button type="button" class="tab-btn" data-tab="calendar">5. Calendar</button>
         <button type="button" class="tab-btn" data-tab="settings">6. Settings</button>
       </nav>
     </div>
   </header>
 
-  <main class="container main-wrap">
+  <main class="container main-wrap" id="appMain">
     <!-- TAB 1: WEEKLY PLAN -->
     <section id="panel-planner" class="tab-panel active">
       <div class="section-head">
@@ -795,7 +882,7 @@
       <div class="section-head">
         <div>
           <h2 class="section-title">Country Recipe Vault</h2>
-          <p class="section-desc">Organize recipes by meal type, category, nutrient balance (Fibre, Carb, Protein), and protein source.</p>
+          <p class="section-desc">Grouped by meal category with Nutrient Type (Fibre, Carb, Protein), Protein Source, and Freezer-Friendly badges.</p>
         </div>
         <button type="button" class="btn btn-primary" data-action="open-new-recipe">+ New Recipe</button>
       </div>
@@ -805,9 +892,13 @@
         <select id="recipeMealTypeFilter" class="control-select" aria-label="Filter by Meal Type"></select>
         <select id="recipeCategoryFilter" class="control-select" aria-label="Filter by Category"></select>
         <select id="recipeProteinFilter" class="control-select" aria-label="Filter by Protein Source"></select>
+        <label class="nutrient-option" style="padding:6px 12px;font-size:0.79rem;">
+          <input type="checkbox" id="recipeFreezerFilter" />
+          <span>&#10052;&#65039; Freezer-Friendly</span>
+        </label>
       </div>
 
-      <div id="recipesGrid" class="recipes-grid"></div>
+      <div id="recipesGrid"></div>
     </section>
 
     <!-- TAB 3: TASKS -->
@@ -834,12 +925,12 @@
       <div id="tasksContainer" class="stack-col"></div>
     </section>
 
-    <!-- TAB 4: GROCERY & PROVISIONS -->
+    <!-- TAB 4: SHOPPING LIST -->
     <section id="panel-shopping" class="tab-panel">
       <div class="section-head">
         <div>
-          <h2 class="section-title">Market Grocery &amp; Pantry Larder</h2>
-          <p class="section-desc">Consolidated ingredients for the selected week with inline quantities, units, and pantry stock toggles.</p>
+          <h2 class="section-title">Shopping List</h2>
+          <p class="section-desc">Consolidated ingredients across all recipe sections (including marinades &amp; sauces) with flexible fractions and pantry toggles.</p>
         </div>
         <button type="button" class="btn" data-action="copy-shopping-list">&#128203; Copy Shopping List</button>
       </div>
@@ -847,7 +938,7 @@
       <div class="cottage-card" style="margin-bottom:16px;">
         <div class="dynamic-row" style="position:relative;z-index:2;margin-bottom:0;">
           <input type="text" id="quickShopName" class="control-input" placeholder="Quick-add market or pantry item..." style="flex:1;min-width:180px;" />
-          <input type="number" id="quickShopQty" class="control-input qty-input" value="1" min="0.1" step="0.1" />
+          <input type="text" id="quickShopQty" class="control-input qty-input" value="1" placeholder="1/2, 1.5" aria-label="Quantity" />
           <select id="quickShopUnit" class="control-select" aria-label="Shopping Unit"></select>
           <select id="quickShopCat" class="control-select" aria-label="Grocery Category">
             <option value="Meat, Poultry & Seafood">Meat, Poultry &amp; Seafood</option>
@@ -886,7 +977,7 @@
             <strong id="calRangeTitle" style="font-family:var(--font-display);font-size:1.3rem;margin-left:6px;"></strong>
           </div>
           <div class="week-toolbar">
-            <input type="date" id="calQuickDate" class="control-input" />
+            <input type="date" id="calQuickDate" class="control-input" aria-label="Quick Calendar Task Date" />
             <input type="text" id="calQuickText" class="control-input" placeholder="Add task to date..." />
             <button type="button" class="btn btn-primary btn-sm" data-action="cal-add-task">+ Add</button>
           </div>
@@ -900,12 +991,12 @@
       <div class="section-head">
         <div>
           <h2 class="section-title">Kitchen &amp; Larder Settings</h2>
-          <p class="section-desc">Customize units, meal types, categories, weekly day templates, and JSON backups.</p>
+          <p class="section-desc">Customize units, meal types, categories, protein source tags, weekly day templates, and JSON backups.</p>
         </div>
         <div class="week-toolbar">
-          <button type="button" class="btn btn-sm" data-action="export-backup">&#11015; Export JSON</button>
+          <button type="button" class="btn btn-sm" data-action="export-backup">&#11015; Export Larder Backup (.json)</button>
           <label class="btn btn-sm" style="cursor:pointer;">
-            &#11014; Import JSON
+            &#11014; Import Larder Backup (.json)
             <input type="file" id="importBackupInput" accept=".json,application/json" style="display:none;" />
           </label>
         </div>
@@ -974,8 +1065,17 @@
           <input type="text" id="editRecipeDinnerTip" class="control-input" style="width:100%;" placeholder="e.g., Keep momos separate and add to hot broth at dinner" />
         </div>
 
+        <div class="form-group" style="background:var(--cornflower-soft);border:1px solid var(--cornflower-border);border-radius:12px;padding:12px;">
+          <label class="nutrient-option" style="background:#FFFDF8;margin-bottom:8px;">
+            <input type="checkbox" id="editRecipeFreezerFriendly" />
+            <span>&#10052;&#65039; Freezer-Friendly (Batch Prep to Freeze)</span>
+          </label>
+          <label for="editRecipeFreezerNote" style="margin-top:4px;">Freeze Stage / Batch-Prep Instructions</label>
+          <input type="text" id="editRecipeFreezerNote" class="control-input" style="width:100%;" placeholder="e.g., Freeze cooked chicken &amp; aromatics before adding stock; add hot stock when reheating" />
+        </div>
+
         <div class="form-group">
-          <label for="editRecipeImageUrl">Dish Photo URL or Upload</label>
+          <label for="editRecipeImageUrl">Main Dish Photo URL or Upload</label>
           <div class="dynamic-row">
             <input type="url" id="editRecipeImageUrl" class="control-input" style="flex:1;" placeholder="https://..." />
             <label class="btn btn-sm" style="cursor:pointer;">
@@ -986,9 +1086,26 @@
         </div>
 
         <div class="form-group">
-          <label>Ingredients</label>
-          <div id="editIngredientsContainer"></div>
-          <button type="button" class="btn btn-sm" data-action="add-edit-ingredient">+ Add Ingredient</button>
+          <label for="editRecipeCardImageUrl">Recipe Card Photo (Handwritten / Printed Card)</label>
+          <div class="dynamic-row">
+            <input type="url" id="editRecipeCardImageUrl" class="control-input" style="flex:1;" placeholder="https://... or upload photo below" />
+            <label class="btn btn-sm" style="cursor:pointer;">
+              Upload Card
+              <input type="file" id="editRecipeCardImageFile" accept="image/*" style="display:none;" />
+            </label>
+            <button type="button" class="btn btn-rose btn-sm" data-action="remove-edit-card-image">Remove</button>
+          </div>
+          <div id="editRecipeCardPreview" class="recipe-card-preview-box" style="display:none;margin-top:8px;">
+            <img id="editRecipeCardPreviewImg" class="recipe-card-preview-img" src="" alt="Recipe Card Preview" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
+            <label style="margin:0;">Ingredients (Sub-Sections like Main Ingredients, Marinade, Sauce)</label>
+            <button type="button" class="btn btn-sm" data-action="add-edit-ingredient-section">+ Add Ingredient Section</button>
+          </div>
+          <div id="editIngredientSectionsContainer"></div>
         </div>
 
         <div class="form-group">
@@ -1011,13 +1128,39 @@
     </div>
   </div>
 
+  <!-- RECIPE CARD ZOOM LIGHTBOX -->
+  <div id="recipeCardLightbox" class="lightbox-backdrop" role="dialog" aria-modal="true">
+    <img id="lightboxImg" class="lightbox-img" src="" alt="Zoomed Recipe Card" />
+  </div>
+
   <div id="toastBanner" class="toast-banner" role="status"></div>
 
   <script>
-    (function () {
+    window.onerror = function (msg, url, lineNo) {
+      try {
+        var main = document.getElementById('appMain') || document.body;
+        if (main && !document.getElementById('fatalErrorBox')) {
+          var box = document.createElement('div');
+          box.id = 'fatalErrorBox';
+          box.className = 'fatal-error-box';
+          box.innerHTML =
+            '<h2 style="margin-top:0;color:#B86B5B;">PrepFlow 7 encountered a loading issue</h2>' +
+            '<p style="font-size:0.9rem;">' + String(msg || 'Unexpected error') + (lineNo ? ' (line ' + lineNo + ')' : '') + '</p>' +
+            '<button type="button" id="fatalResetBtn" style="padding:9px 16px;border-radius:10px;border:none;background:#4A6B53;color:#FFFDF8;font-weight:700;cursor:pointer;">Reset &amp; Reload App</button>';
+          main.insertBefore(box, main.firstChild);
+          document.getElementById('fatalResetBtn').onclick = function () {
+            try { window.localStorage.removeItem('prepflow7_html_v1'); } catch (e) {}
+            window.location.reload();
+          };
+        }
+      } catch (e) {}
+      return false;
+    };
+
+    function bootPrepFlow() {
       'use strict';
 
-      var STORAGE_KEY = 'prepflow7_html_v2';
+      var STORAGE_KEY = 'prepflow7_html_v1';
       var memoryFallback = null;
 
       var safeStorage = {
@@ -1083,7 +1226,6 @@
       ];
 
       var DEFAULT_RECIPES = [
-        // BREAKFASTS
         {
           id: 'bf-biscuits',
           title: 'Frozen Herb & Cheddar Biscuits + Boiled Eggs',
@@ -1091,12 +1233,19 @@
           category: 'Freezer & Quick Breakfast',
           nutrients: ['Carb', 'Protein'],
           proteinTag: 'Egg',
+          freezerFriendly: true,
+          freezerNote: 'Freeze unbaked biscuit rounds on a tray; bake straight from frozen at 200°C for 14 mins.',
           imageUrl: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80',
           dinnerTip: 'Bake biscuits straight from frozen in the morning; keep boiled eggs unpeeled in the fridge until ready to eat.',
-          ingredients: [
-            { name: 'Whole-Wheat Flour', qty: 250, unit: 'g', category: 'Grains, Lentils & Pulses' },
-            { name: 'Cheddar Cheese', qty: 100, unit: 'g', category: 'Dairy, Eggs & Bakery' },
-            { name: 'Eggs', qty: 6, unit: 'pcs', category: 'Dairy, Eggs & Bakery' }
+          ingredientSections: [
+            {
+              name: 'Main Ingredients',
+              items: [
+                { name: 'Whole-Wheat Flour', qty: '250', unit: 'g', category: 'Grains, Lentils & Pulses' },
+                { name: 'Cheddar Cheese', qty: '100', unit: 'g', category: 'Dairy, Eggs & Bakery' },
+                { name: 'Eggs', qty: '6', unit: 'pcs', category: 'Dairy, Eggs & Bakery' }
+              ]
+            }
           ],
           instructions: [
             'Mix flour, baking powder, cold butter, cheddar, and chives; cut biscuits and freeze on a tray.',
@@ -1113,12 +1262,19 @@
           category: 'Freezer & Quick Breakfast',
           nutrients: ['Carb', 'Protein', 'Fibre'],
           proteinTag: 'Egg',
+          freezerFriendly: true,
+          freezerNote: 'Freeze spiced tomato-pepper base in single-serve jars; thaw overnight and poach eggs fresh.',
           imageUrl: 'https://images.unsplash.com/photo-1590412227252-565eb1d133ae?auto=format&fit=crop&w=800&q=80',
           dinnerTip: 'Thaw single-serve shakshuka base overnight in the fridge; poach fresh eggs in the simmering sauce right before eating.',
-          ingredients: [
-            { name: 'Ripe Tomatoes & Bell Peppers', qty: 400, unit: 'g', category: 'Vegetables & Fresh Produce' },
-            { name: 'Eggs', qty: 4, unit: 'pcs', category: 'Dairy, Eggs & Bakery' },
-            { name: 'Sourdough Slices', qty: 4, unit: 'slices', category: 'Dairy, Eggs & Bakery' }
+          ingredientSections: [
+            {
+              name: 'Main Ingredients',
+              items: [
+                { name: 'Ripe Tomatoes & Bell Peppers', qty: '400', unit: 'g', category: 'Vegetables & Fresh Produce' },
+                { name: 'Eggs', qty: '4', unit: 'pcs', category: 'Dairy, Eggs & Bakery' },
+                { name: 'Sourdough Slices', qty: '4', unit: 'slices', category: 'Dairy, Eggs & Bakery' }
+              ]
+            }
           ],
           instructions: [
             'Simmer diced peppers, onions, cumin, and tomatoes into a thick sauce; freeze in single portions.',
@@ -1135,12 +1291,19 @@
           category: 'Freezer & Quick Breakfast',
           nutrients: ['Carb', 'Protein', 'Fibre'],
           proteinTag: 'Egg',
+          freezerFriendly: false,
+          freezerNote: '',
           imageUrl: 'https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=800&q=80',
           dinnerTip: 'Best cooked fresh in 5 minutes; keep pre-washed baby spinach ready in a paper-towel-lined box.',
-          ingredients: [
-            { name: 'Eggs', qty: 6, unit: 'pcs', category: 'Dairy, Eggs & Bakery' },
-            { name: 'Baby Spinach', qty: 150, unit: 'g', category: 'Vegetables & Fresh Produce' },
-            { name: 'Multigrain Bread', qty: 4, unit: 'slices', category: 'Dairy, Eggs & Bakery' }
+          ingredientSections: [
+            {
+              name: 'Main Ingredients',
+              items: [
+                { name: 'Eggs', qty: '6', unit: 'pcs', category: 'Dairy, Eggs & Bakery' },
+                { name: 'Baby Spinach', qty: '150', unit: 'g', category: 'Vegetables & Fresh Produce' },
+                { name: 'Multigrain Bread', qty: '4', unit: 'slices', category: 'Dairy, Eggs & Bakery' }
+              ]
+            }
           ],
           instructions: [
             'Wilt spinach in a buttered skillet, pour in whisked eggs, and fold gently over low heat for 2 mins.',
@@ -1148,8 +1311,6 @@
           ],
           prepTasks: []
         },
-
-        // SOUP DAY
         {
           id: 'mon-tomato',
           title: 'Roasted Tomato & Basil Soup with Shredded Chicken',
@@ -1157,13 +1318,20 @@
           category: 'Soup Day',
           nutrients: ['Carb', 'Protein', 'Fibre'],
           proteinTag: 'Chicken',
+          freezerFriendly: true,
+          freezerNote: 'Freeze blended roasted tomato base before adding cream or fresh basil; stir in shredded chicken when reheating.',
           imageUrl: 'https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=800&q=80',
           dinnerTip: 'Reheat the soup base gently on low heat and add fresh basil leaves and toasted sourdough right before dinner.',
-          ingredients: [
-            { name: 'Ripe Tomatoes & Carrots', qty: 800, unit: 'g', category: 'Vegetables & Fresh Produce' },
-            { name: 'Chicken Breast (for shredding)', qty: 300, unit: 'g', category: 'Meat, Poultry & Seafood' },
-            { name: 'Sourdough Loaf', qty: 1, unit: 'packs', category: 'Dairy, Eggs & Bakery' },
-            { name: 'Vegetable Broth & Olive Oil', qty: 1, unit: 'packs', category: 'Provisions & Pantry' }
+          ingredientSections: [
+            {
+              name: 'Main Ingredients',
+              items: [
+                { name: 'Ripe Tomatoes & Carrots', qty: '800', unit: 'g', category: 'Vegetables & Fresh Produce' },
+                { name: 'Chicken Breast (for shredding)', qty: '300', unit: 'g', category: 'Meat, Poultry & Seafood' },
+                { name: 'Sourdough Loaf', qty: '1', unit: 'packs', category: 'Dairy, Eggs & Bakery' },
+                { name: 'Vegetable Broth & Olive Oil', qty: '1', unit: 'packs', category: 'Provisions & Pantry' }
+              ]
+            }
           ],
           instructions: [
             'Roast halved tomatoes, carrots, onion, and garlic at 200°C for 25 mins.',
@@ -1181,12 +1349,19 @@
           category: 'Soup Day',
           nutrients: ['Carb', 'Protein', 'Fibre'],
           proteinTag: 'Chicken',
+          freezerFriendly: true,
+          freezerNote: 'Prep and freeze aromatics & veggies before adding stock; add hot stock and momos when cooking.',
           imageUrl: 'https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=800&q=80',
           dinnerTip: 'Keep the momos separately in an airtight box and add them to the hot broth later during dinner so they stay firm.',
-          ingredients: [
-            { name: 'Chicken Momos', qty: 12, unit: 'pcs', category: 'Meat, Poultry & Seafood' },
-            { name: 'Bok Choy, Carrots & Cabbage', qty: 450, unit: 'g', category: 'Vegetables & Fresh Produce' },
-            { name: 'Ginger, Garlic & Soy Sauce', qty: 1, unit: 'packs', category: 'Provisions & Pantry' }
+          ingredientSections: [
+            {
+              name: 'Main Ingredients',
+              items: [
+                { name: 'Chicken Momos', qty: '12', unit: 'pcs', category: 'Meat, Poultry & Seafood' },
+                { name: 'Bok Choy, Carrots & Cabbage', qty: '450', unit: 'g', category: 'Vegetables & Fresh Produce' },
+                { name: 'Ginger, Garlic & Soy Sauce', qty: '1', unit: 'packs', category: 'Provisions & Pantry' }
+              ]
+            }
           ],
           instructions: [
             'Simmer ginger-garlic clear broth for 12 mins.',
@@ -1204,12 +1379,19 @@
           category: 'Soup Day',
           nutrients: ['Carb', 'Protein', 'Fibre'],
           proteinTag: 'Prawn',
+          freezerFriendly: true,
+          freezerNote: 'Freeze corn & diced carrot soup base without prawns; poach prawns fresh for 3 mins when serving.',
           imageUrl: 'https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=800&q=80',
           dinnerTip: 'Keep the dinner portion of poached prawns separate from the broth and add them during the final 1 minute of reheating.',
-          ingredients: [
-            { name: 'Prawns (Peeled & Deveined)', qty: 300, unit: 'g', category: 'Meat, Poultry & Seafood' },
-            { name: 'Sweet Corn, Carrots & Spring Onions', qty: 400, unit: 'g', category: 'Vegetables & Fresh Produce' },
-            { name: 'Ginger, Garlic & White Pepper', qty: 1, unit: 'packs', category: 'Provisions & Pantry' }
+          ingredientSections: [
+            {
+              name: 'Main Ingredients',
+              items: [
+                { name: 'Prawns (Peeled & Deveined)', qty: '300', unit: 'g', category: 'Meat, Poultry & Seafood' },
+                { name: 'Sweet Corn, Carrots & Spring Onions', qty: '400', unit: 'g', category: 'Vegetables & Fresh Produce' },
+                { name: 'Ginger, Garlic & White Pepper', qty: '1', unit: 'packs', category: 'Provisions & Pantry' }
+              ]
+            }
           ],
           instructions: [
             'Simmer sweet corn, diced carrots, ginger, and garlic in clear stock for 12 mins.',
@@ -1227,12 +1409,19 @@
           category: 'Soup Day',
           nutrients: ['Carb', 'Protein', 'Fibre'],
           proteinTag: 'Lentil / Dal',
+          freezerFriendly: true,
+          freezerNote: 'Freezes wonderfully fully cooked in airtight portions for up to 3 months.',
           imageUrl: 'https://images.unsplash.com/photo-1604152135912-04a022e23696?auto=format&fit=crop&w=800&q=80',
           dinnerTip: 'Chili thickens by dinner; add 2 tbsp water when reheating and top with fresh coriander and toasted sourdough.',
-          ingredients: [
-            { name: 'Red Lentils (Masoor) & Kidney Beans', qty: 240, unit: 'g', category: 'Grains, Lentils & Pulses' },
-            { name: 'Tomatoes, Bell Peppers & Onions', qty: 500, unit: 'g', category: 'Vegetables & Fresh Produce' },
-            { name: 'Smoked Paprika, Cumin & Oregano', qty: 1, unit: 'packs', category: 'Provisions & Pantry' }
+          ingredientSections: [
+            {
+              name: 'Main Ingredients',
+              items: [
+                { name: 'Red Lentils (Masoor) & Kidney Beans', qty: '240', unit: 'g', category: 'Grains, Lentils & Pulses' },
+                { name: 'Tomatoes, Bell Peppers & Onions', qty: '500', unit: 'g', category: 'Vegetables & Fresh Produce' },
+                { name: 'Smoked Paprika, Cumin & Oregano', qty: '1', unit: 'packs', category: 'Provisions & Pantry' }
+              ]
+            }
           ],
           instructions: [
             'Sauté onions, peppers, garlic, cumin, and smoked paprika.',
@@ -1243,8 +1432,6 @@
             { window: 'Day-Of', text: 'Simmer red lentils, beans & tomatoes with smoky spices (22m)' }
           ]
         },
-
-        // BOWL DAY
         {
           id: 'tue-rajma',
           title: 'Spiced Rajma & Fajita Veggie Bowl',
@@ -1252,13 +1439,20 @@
           category: 'Bowl Day',
           nutrients: ['Carb', 'Protein', 'Fibre'],
           proteinTag: 'Lentil / Dal',
+          freezerFriendly: true,
+          freezerNote: 'Freeze cooked rajma masala in portions; pair with fresh fajita peppers and cold toppings on serving day.',
           imageUrl: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80',
           dinnerTip: 'Store cold salsa, shredded lettuce, and yogurt separately so you only reheat the rice, rajma, and fajita veggies at dinner.',
-          ingredients: [
-            { name: 'Dry Rajma (Kidney Beans)', qty: 220, unit: 'g', category: 'Grains, Lentils & Pulses' },
-            { name: 'Brown Rice', qty: 220, unit: 'g', category: 'Grains, Lentils & Pulses' },
-            { name: 'Bell Peppers, Onions & Romaine', qty: 450, unit: 'g', category: 'Vegetables & Fresh Produce' },
-            { name: 'Greek Yogurt / Curd', qty: 150, unit: 'g', category: 'Dairy, Eggs & Bakery' }
+          ingredientSections: [
+            {
+              name: 'Main Ingredients',
+              items: [
+                { name: 'Dry Rajma (Kidney Beans)', qty: '220', unit: 'g', category: 'Grains, Lentils & Pulses' },
+                { name: 'Brown Rice', qty: '220', unit: 'g', category: 'Grains, Lentils & Pulses' },
+                { name: 'Bell Peppers, Onions & Romaine', qty: '450', unit: 'g', category: 'Vegetables & Fresh Produce' },
+                { name: 'Greek Yogurt / Curd', qty: '150', unit: 'g', category: 'Dairy, Eggs & Bakery' }
+              ]
+            }
           ],
           instructions: [
             'Simmer pressure-cooked rajma in spiced tomato-cumin masala for 10 mins.',
@@ -1277,13 +1471,20 @@
           category: 'Bowl Day',
           nutrients: ['Carb', 'Protein', 'Fibre'],
           proteinTag: 'Chicken',
+          freezerFriendly: false,
+          freezerNote: '',
           imageUrl: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80',
           dinnerTip: 'Keep shredded lettuce, tomato salsa, and avocado chilled in a separate container; reheat only the rice, beans, and chicken.',
-          ingredients: [
-            { name: 'Chicken Breast', qty: 400, unit: 'g', category: 'Meat, Poultry & Seafood' },
-            { name: 'Brown Rice', qty: 220, unit: 'g', category: 'Grains, Lentils & Pulses' },
-            { name: 'Lettuce, Tomatoes & Avocado', qty: 450, unit: 'g', category: 'Vegetables & Fresh Produce' },
-            { name: 'Black Beans & Taco Spices', qty: 1, unit: 'packs', category: 'Provisions & Pantry' }
+          ingredientSections: [
+            {
+              name: 'Main Ingredients',
+              items: [
+                { name: 'Chicken Breast', qty: '400', unit: 'g', category: 'Meat, Poultry & Seafood' },
+                { name: 'Brown Rice', qty: '220', unit: 'g', category: 'Grains, Lentils & Pulses' },
+                { name: 'Lettuce, Tomatoes & Avocado', qty: '450', unit: 'g', category: 'Vegetables & Fresh Produce' },
+                { name: 'Black Beans & Taco Spices', qty: '1', unit: 'packs', category: 'Provisions & Pantry' }
+              ]
+            }
           ],
           instructions: [
             'Warm cilantro-lime brown rice, black beans, and sliced chipotle roast chicken.',
@@ -1301,13 +1502,20 @@
           category: 'Bowl Day',
           nutrients: ['Carb', 'Protein', 'Fibre'],
           proteinTag: 'Soya',
+          freezerFriendly: true,
+          freezerNote: 'Soya keema freezes well after simmering; store rice separately or cook fresh.',
           imageUrl: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80',
           dinnerTip: 'Keep cucumber-mint raita and pickled onions chilled separately; sprinkle 1 tbsp water on the rice and soya masala when reheating.',
-          ingredients: [
-            { name: 'Soya Granules / Chunks', qty: 180, unit: 'g', category: 'Grains, Lentils & Pulses' },
-            { name: 'Basmati / Brown Rice', qty: 220, unit: 'g', category: 'Grains, Lentils & Pulses' },
-            { name: 'Green Peas, Tomatoes & Cucumber', qty: 400, unit: 'g', category: 'Vegetables & Fresh Produce' },
-            { name: 'Garam Masala, Cumin & Curd', qty: 1, unit: 'packs', category: 'Provisions & Pantry' }
+          ingredientSections: [
+            {
+              name: 'Main Ingredients',
+              items: [
+                { name: 'Soya Granules / Chunks', qty: '180', unit: 'g', category: 'Grains, Lentils & Pulses' },
+                { name: 'Basmati / Brown Rice', qty: '220', unit: 'g', category: 'Grains, Lentils & Pulses' },
+                { name: 'Green Peas, Tomatoes & Cucumber', qty: '400', unit: 'g', category: 'Vegetables & Fresh Produce' },
+                { name: 'Garam Masala, Cumin & Curd', qty: '1', unit: 'packs', category: 'Provisions & Pantry' }
+              ]
+            }
           ],
           instructions: [
             'Rehydrate soya granules in hot salted water, squeeze dry, and simmer with onion-tomato masala, green peas, and garam masala.',
@@ -1318,8 +1526,6 @@
             { window: 'Day-Of', text: 'Simmer spiced soya keema & green peas (12m) and assemble bowl' }
           ]
         },
-
-        // SANDWICH / WRAP DAY
         {
           id: 'wed-chicken-sub',
           title: 'Grilled Chicken Pesto Ciabatta Sandwich',
@@ -1327,13 +1533,20 @@
           category: 'Sandwich / Wrap Day',
           nutrients: ['Carb', 'Protein', 'Fibre'],
           proteinTag: 'Chicken',
+          freezerFriendly: false,
+          freezerNote: '',
           imageUrl: 'https://images.unsplash.com/photo-1553909489-cd47e0907980?auto=format&fit=crop&w=800&q=80',
           dinnerTip: 'Keep the filling and bread separate; assemble and toast the second ciabatta roll fresh at dinner so the bread never gets soggy.',
-          ingredients: [
-            { name: 'Chicken Breast', qty: 400, unit: 'g', category: 'Meat, Poultry & Seafood' },
-            { name: 'Ciabatta Rolls', qty: 4, unit: 'pcs', category: 'Dairy, Eggs & Bakery' },
-            { name: 'Arugula, Cucumber & Tomatoes', qty: 350, unit: 'g', category: 'Vegetables & Fresh Produce' },
-            { name: 'Basil Pesto', qty: 1, unit: 'jars', category: 'Provisions & Pantry' }
+          ingredientSections: [
+            {
+              name: 'Main Ingredients',
+              items: [
+                { name: 'Chicken Breast', qty: '400', unit: 'g', category: 'Meat, Poultry & Seafood' },
+                { name: 'Ciabatta Rolls', qty: '4', unit: 'pcs', category: 'Dairy, Eggs & Bakery' },
+                { name: 'Arugula, Cucumber & Tomatoes', qty: '350', unit: 'g', category: 'Vegetables & Fresh Produce' },
+                { name: 'Basil Pesto', qty: '1', unit: 'jars', category: 'Provisions & Pantry' }
+              ]
+            }
           ],
           instructions: [
             'Spread basil pesto on split ciabatta, layer sliced roast chicken and cheese, and toast 3 mins.',
@@ -1351,13 +1564,26 @@
           category: 'Sandwich / Wrap Day',
           nutrients: ['Carb', 'Protein', 'Fibre'],
           proteinTag: 'Paneer',
+          freezerFriendly: false,
+          freezerNote: '',
           imageUrl: 'https://images.unsplash.com/photo-1553909489-cd47e0907980?auto=format&fit=crop&w=800&q=80',
           dinnerTip: 'Store grilled paneer filling and fresh mint slaw separately; warm and roll in a fresh wrap or ciabatta at dinner.',
-          ingredients: [
-            { name: 'Fresh Paneer', qty: 250, unit: 'g', category: 'Dairy, Eggs & Bakery' },
-            { name: 'Whole-Wheat Wraps / Ciabatta', qty: 4, unit: 'pcs', category: 'Dairy, Eggs & Bakery' },
-            { name: 'Bell Peppers, Red Onion & Mint', qty: 350, unit: 'g', category: 'Vegetables & Fresh Produce' },
-            { name: 'Tandoori Masala & Hung Curd', qty: 1, unit: 'packs', category: 'Provisions & Pantry' }
+          ingredientSections: [
+            {
+              name: 'Main Ingredients',
+              items: [
+                { name: 'Fresh Paneer', qty: '250', unit: 'g', category: 'Dairy, Eggs & Bakery' },
+                { name: 'Whole-Wheat Wraps / Ciabatta', qty: '4', unit: 'pcs', category: 'Dairy, Eggs & Bakery' },
+                { name: 'Bell Peppers, Red Onion & Mint', qty: '350', unit: 'g', category: 'Vegetables & Fresh Produce' }
+              ]
+            },
+            {
+              name: 'Tikka Marinade',
+              items: [
+                { name: 'Hung Curd / Greek Yogurt', qty: '1/2', unit: 'cup', category: 'Dairy, Eggs & Bakery' },
+                { name: 'Tandoori Masala', qty: '1', unit: 'tbsp', category: 'Provisions & Pantry' }
+              ]
+            }
           ],
           instructions: [
             'Pan-sear tandoori-marinated paneer strips and sliced bell peppers until lightly charred.',
@@ -1375,13 +1601,20 @@
           category: 'Sandwich / Wrap Day',
           nutrients: ['Carb', 'Protein', 'Fibre'],
           proteinTag: 'Fish',
+          freezerFriendly: false,
+          freezerNote: '',
           imageUrl: 'https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=800&q=80',
           dinnerTip: 'Keep the cooked fish fillet and crunchy cabbage-dill slaw separate; warm the fish in an air fryer for 3 mins before assembling on toasted bread.',
-          ingredients: [
-            { name: 'White Fish Fillets', qty: 400, unit: 'g', category: 'Meat, Poultry & Seafood' },
-            { name: 'Sourdough / Sub Rolls', qty: 4, unit: 'pcs', category: 'Dairy, Eggs & Bakery' },
-            { name: 'Cabbage, Dill, Pickles & Lettuce', qty: 350, unit: 'g', category: 'Vegetables & Fresh Produce' },
-            { name: 'Yogurt Tartar & Olive Oil', qty: 1, unit: 'packs', category: 'Provisions & Pantry' }
+          ingredientSections: [
+            {
+              name: 'Main Ingredients',
+              items: [
+                { name: 'White Fish Fillets', qty: '400', unit: 'g', category: 'Meat, Poultry & Seafood' },
+                { name: 'Sourdough / Sub Rolls', qty: '4', unit: 'pcs', category: 'Dairy, Eggs & Bakery' },
+                { name: 'Cabbage, Dill, Pickles & Lettuce', qty: '350', unit: 'g', category: 'Vegetables & Fresh Produce' },
+                { name: 'Yogurt Tartar & Olive Oil', qty: '1', unit: 'packs', category: 'Provisions & Pantry' }
+              ]
+            }
           ],
           instructions: [
             'Season fish fillets with lemon, garlic, and paprika; pan-sear or air-fry for 8 mins until golden.',
@@ -1392,8 +1625,6 @@
             { window: 'Day-Of', text: 'Pan-sear herb fish fillets & assemble toasted subs with fresh slaw' }
           ]
         },
-
-        // PASTA & NOODLE DAY
         {
           id: 'thu-prawn-noodles',
           title: 'Garlic Butter Prawn & Broccoli Noodles',
@@ -1401,13 +1632,26 @@
           category: 'Pasta & Noodle Day',
           nutrients: ['Carb', 'Protein', 'Fibre'],
           proteinTag: 'Prawn',
+          freezerFriendly: false,
+          freezerNote: '',
           imageUrl: 'https://images.unsplash.com/photo-1563379926898-05f4575a45d8?auto=format&fit=crop&w=800&q=80',
           dinnerTip: 'Reheat gently in a covered pan with 1 tbsp water for 2 minutes so the prawns stay tender and juicy.',
-          ingredients: [
-            { name: 'Prawns (Peeled & Deveined)', qty: 350, unit: 'g', category: 'Meat, Poultry & Seafood' },
-            { name: 'Whole-Wheat Noodles', qty: 240, unit: 'g', category: 'Grains, Lentils & Pulses' },
-            { name: 'Broccoli Florets & Bell Peppers', qty: 400, unit: 'g', category: 'Vegetables & Fresh Produce' },
-            { name: 'Garlic, Butter & Soy Sauce', qty: 1, unit: 'packs', category: 'Provisions & Pantry' }
+          ingredientSections: [
+            {
+              name: 'Main Ingredients',
+              items: [
+                { name: 'Prawns (Peeled & Deveined)', qty: '350', unit: 'g', category: 'Meat, Poultry & Seafood' },
+                { name: 'Whole-Wheat Noodles', qty: '240', unit: 'g', category: 'Grains, Lentils & Pulses' },
+                { name: 'Broccoli Florets & Bell Peppers', qty: '400', unit: 'g', category: 'Vegetables & Fresh Produce' }
+              ]
+            },
+            {
+              name: 'Garlic Butter Soy Sauce',
+              items: [
+                { name: 'Soy Sauce', qty: '2', unit: 'tbsp', category: 'Provisions & Pantry' },
+                { name: 'Garlic', qty: '4', unit: 'cloves', category: 'Vegetables & Fresh Produce' }
+              ]
+            }
           ],
           instructions: [
             'Boil noodles until al dente; blanch broccoli florets in the last 2 mins.',
@@ -1426,13 +1670,20 @@
           category: 'Pasta & Noodle Day',
           nutrients: ['Carb', 'Protein', 'Fibre'],
           proteinTag: 'Chicken',
+          freezerFriendly: false,
+          freezerNote: '',
           imageUrl: 'https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80',
           dinnerTip: 'Add 1–2 tbsp water or broth when reheating noodles in a covered skillet so they stay glossy and never dry out.',
-          ingredients: [
-            { name: 'Chicken Breast Strips', qty: 350, unit: 'g', category: 'Meat, Poultry & Seafood' },
-            { name: 'Buckwheat / Whole-Wheat Noodles', qty: 240, unit: 'g', category: 'Grains, Lentils & Pulses' },
-            { name: 'Broccoli & Carrots', qty: 400, unit: 'g', category: 'Vegetables & Fresh Produce' },
-            { name: 'Soy Sauce & Sesame Oil', qty: 1, unit: 'bottles', category: 'Provisions & Pantry' }
+          ingredientSections: [
+            {
+              name: 'Main Ingredients',
+              items: [
+                { name: 'Chicken Breast Strips', qty: '350', unit: 'g', category: 'Meat, Poultry & Seafood' },
+                { name: 'Buckwheat / Whole-Wheat Noodles', qty: '240', unit: 'g', category: 'Grains, Lentils & Pulses' },
+                { name: 'Broccoli & Carrots', qty: '400', unit: 'g', category: 'Vegetables & Fresh Produce' },
+                { name: 'Soy Sauce & Sesame Oil', qty: '1', unit: 'bottles', category: 'Provisions & Pantry' }
+              ]
+            }
           ],
           instructions: [
             'Boil noodles and blanch broccoli florets; stir-fry chicken strips and carrots in garlic and sesame oil.',
@@ -1450,13 +1701,20 @@
           category: 'Pasta & Noodle Day',
           nutrients: ['Carb', 'Protein', 'Fibre'],
           proteinTag: 'Lentil / Dal',
+          freezerFriendly: true,
+          freezerNote: 'Freeze lentil-mushroom ragu sauce on its own; boil fresh spaghetti on serving day.',
           imageUrl: 'https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=800&q=80',
           dinnerTip: 'Add 2 tbsp water when reheating spaghetti so the savory lentil-mushroom ragu coats the pasta smoothly.',
-          ingredients: [
-            { name: 'Brown / Green Lentils', qty: 180, unit: 'g', category: 'Grains, Lentils & Pulses' },
-            { name: 'Whole-Wheat Spaghetti', qty: 240, unit: 'g', category: 'Grains, Lentils & Pulses' },
-            { name: 'Cremini Mushrooms, Carrots & Basil', qty: 350, unit: 'g', category: 'Vegetables & Fresh Produce' },
-            { name: 'Crushed Tomatoes & Olive Oil', qty: 1, unit: 'packs', category: 'Provisions & Pantry' }
+          ingredientSections: [
+            {
+              name: 'Main Ingredients',
+              items: [
+                { name: 'Brown / Green Lentils', qty: '180', unit: 'g', category: 'Grains, Lentils & Pulses' },
+                { name: 'Whole-Wheat Spaghetti', qty: '240', unit: 'g', category: 'Grains, Lentils & Pulses' },
+                { name: 'Cremini Mushrooms, Carrots & Basil', qty: '350', unit: 'g', category: 'Vegetables & Fresh Produce' },
+                { name: 'Crushed Tomatoes & Olive Oil', qty: '1', unit: 'packs', category: 'Provisions & Pantry' }
+              ]
+            }
           ],
           instructions: [
             'Simmer cooked brown lentils with sautéed mushrooms, grated carrot, garlic, and crushed tomatoes for 15 mins.',
@@ -1467,8 +1725,6 @@
             { window: 'Day-Of', text: 'Simmer lentil-mushroom marinara & toss with boiled whole-wheat spaghetti' }
           ]
         },
-
-        // PLATED PROTEIN DAY
         {
           id: 'fri-teriyaki',
           title: 'Glazed Teriyaki Chicken & Steamed Greens',
@@ -1476,13 +1732,25 @@
           category: 'Plated Protein Day',
           nutrients: ['Carb', 'Protein', 'Fibre'],
           proteinTag: 'Chicken',
+          freezerFriendly: false,
+          freezerNote: '',
           imageUrl: 'https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=800&q=80',
           dinnerTip: 'Slice leftover teriyaki chicken only when ready to eat dinner so it retains moisture during reheating.',
-          ingredients: [
-            { name: 'Chicken Breast', qty: 450, unit: 'g', category: 'Meat, Poultry & Seafood' },
-            { name: 'Jasmine Rice', qty: 220, unit: 'g', category: 'Grains, Lentils & Pulses' },
-            { name: 'Broccoli & Carrots', qty: 400, unit: 'g', category: 'Vegetables & Fresh Produce' },
-            { name: 'Teriyaki Glaze & Ginger', qty: 1, unit: 'bottles', category: 'Provisions & Pantry' }
+          ingredientSections: [
+            {
+              name: 'Main Ingredients',
+              items: [
+                { name: 'Chicken Breast', qty: '450', unit: 'g', category: 'Meat, Poultry & Seafood' },
+                { name: 'Jasmine Rice', qty: '220', unit: 'g', category: 'Grains, Lentils & Pulses' },
+                { name: 'Broccoli & Carrots', qty: '400', unit: 'g', category: 'Vegetables & Fresh Produce' }
+              ]
+            },
+            {
+              name: 'Teriyaki Glaze',
+              items: [
+                { name: 'Teriyaki Glaze & Ginger', qty: '1', unit: 'bottles', category: 'Provisions & Pantry' }
+              ]
+            }
           ],
           instructions: [
             'Steam jasmine rice and crisp-tender broccoli & carrots.',
@@ -1500,12 +1768,19 @@
           category: 'Plated Protein Day',
           nutrients: ['Protein'],
           proteinTag: 'Fish',
+          freezerFriendly: false,
+          freezerNote: '',
           imageUrl: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=800&q=80',
           dinnerTip: 'Warm baked fish gently in a covered skillet with a squeeze of lemon and 1 tbsp water for 2–3 mins so it stays flaky.',
-          ingredients: [
-            { name: 'Fish Fillets (Bhetki / Salmon / Snapper)', qty: 450, unit: 'g', category: 'Meat, Poultry & Seafood' },
-            { name: 'Fresh Dill, Parsley & Lemon', qty: 1, unit: 'bunch', category: 'Vegetables & Fresh Produce' },
-            { name: 'Olive Oil, Garlic & Black Pepper', qty: 1, unit: 'packs', category: 'Provisions & Pantry' }
+          ingredientSections: [
+            {
+              name: 'Main Ingredients',
+              items: [
+                { name: 'Fish Fillets (Bhetki / Salmon / Snapper)', qty: '450', unit: 'g', category: 'Meat, Poultry & Seafood' },
+                { name: 'Fresh Dill, Parsley & Lemon', qty: '1', unit: 'bunch', category: 'Vegetables & Fresh Produce' },
+                { name: 'Olive Oil, Garlic & Black Pepper', qty: '1', unit: 'packs', category: 'Provisions & Pantry' }
+              ]
+            }
           ],
           instructions: [
             'Pat fish fillets dry and brush with olive oil, minced garlic, lemon zest, herbs, salt, and pepper.',
@@ -1523,13 +1798,20 @@
           category: 'Plated Protein Day',
           nutrients: ['Carb', 'Protein', 'Fibre'],
           proteinTag: 'Chicken',
+          freezerFriendly: true,
+          freezerNote: 'Freeze creamy chicken-leek filling unbaked under pastry crust; bake straight from thawed for 25 mins.',
           imageUrl: 'https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=800&q=80',
           dinnerTip: 'Reheat dinner portions in a toaster oven or air fryer at 175°C for 6 minutes so the pastry crust stays crisp and flaky.',
-          ingredients: [
-            { name: 'Chicken Breast (Diced)', qty: 400, unit: 'g', category: 'Meat, Poultry & Seafood' },
-            { name: 'Leeks, Carrots & Green Peas', qty: 450, unit: 'g', category: 'Vegetables & Fresh Produce' },
-            { name: 'Puff Pastry / Shortcrust Sheet', qty: 1, unit: 'packs', category: 'Dairy, Eggs & Bakery' },
-            { name: 'Thyme, Stock & Olive Oil', qty: 1, unit: 'packs', category: 'Provisions & Pantry' }
+          ingredientSections: [
+            {
+              name: 'Main Ingredients',
+              items: [
+                { name: 'Chicken Breast (Diced)', qty: '400', unit: 'g', category: 'Meat, Poultry & Seafood' },
+                { name: 'Leeks, Carrots & Green Peas', qty: '450', unit: 'g', category: 'Vegetables & Fresh Produce' },
+                { name: 'Puff Pastry / Shortcrust Sheet', qty: '1', unit: 'packs', category: 'Dairy, Eggs & Bakery' },
+                { name: 'Thyme, Stock & Olive Oil', qty: '1', unit: 'packs', category: 'Provisions & Pantry' }
+              ]
+            }
           ],
           instructions: [
             'Simmer diced chicken, leeks, carrots, and peas in a thyme-scented creamy stock until thick.',
@@ -1547,12 +1829,19 @@
           category: 'Plated Protein Day',
           nutrients: ['Protein'],
           proteinTag: 'Prawn',
+          freezerFriendly: false,
+          freezerNote: '',
           imageUrl: 'https://images.unsplash.com/photo-1563379926898-05f4575a45d8?auto=format&fit=crop&w=800&q=80',
           dinnerTip: 'Warm prawns in a skillet over low heat for 90 seconds with lemon butter so they never overcook.',
-          ingredients: [
-            { name: 'King Prawns (Peeled)', qty: 450, unit: 'g', category: 'Meat, Poultry & Seafood' },
-            { name: 'Parsley, Garlic & Lemon', qty: 1, unit: 'bunch', category: 'Vegetables & Fresh Produce' },
-            { name: 'Olive Oil & Smoked Paprika', qty: 1, unit: 'packs', category: 'Provisions & Pantry' }
+          ingredientSections: [
+            {
+              name: 'Main Ingredients',
+              items: [
+                { name: 'King Prawns (Peeled)', qty: '450', unit: 'g', category: 'Meat, Poultry & Seafood' },
+                { name: 'Parsley, Garlic & Lemon', qty: '1', unit: 'bunch', category: 'Vegetables & Fresh Produce' },
+                { name: 'Olive Oil & Smoked Paprika', qty: '1', unit: 'packs', category: 'Provisions & Pantry' }
+              ]
+            }
           ],
           instructions: [
             'Toss prawns with minced garlic, olive oil, lemon zest, and paprika.',
@@ -1563,8 +1852,6 @@
             { window: 'Day-Of', text: 'Pan-sear garlic-herb prawns (4m) and plate with sides' }
           ]
         },
-
-        // DAL & SABZI THALI
         {
           id: 'sat-dal-thali',
           title: 'Tadka Masoor Dal, Paneer Bhurji & Jeera Sabzi',
@@ -1572,14 +1859,21 @@
           category: 'Dal & Sabzi Thali',
           nutrients: ['Carb', 'Protein', 'Fibre'],
           proteinTag: 'Lentil / Dal',
+          freezerFriendly: true,
+          freezerNote: 'Freeze plain pressure-cooked dal with turmeric; add fresh ghee tadka on the day of serving.',
           imageUrl: 'https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=800&q=80',
           dinnerTip: 'Keep dry sabzi and dal separate; add fresh curd and cucumber kachumber at dinner for crunch.',
-          ingredients: [
-            { name: 'Toor / Masoor Dal', qty: 200, unit: 'g', category: 'Grains, Lentils & Pulses' },
-            { name: 'Whole-Wheat Atta (for Phulkas)', qty: 250, unit: 'g', category: 'Grains, Lentils & Pulses' },
-            { name: 'Fresh Paneer', qty: 200, unit: 'g', category: 'Dairy, Eggs & Bakery' },
-            { name: 'Bhindi / Seasonal Veg & Cucumber', qty: 500, unit: 'g', category: 'Vegetables & Fresh Produce' },
-            { name: 'Ghee, Cumin & Turmeric', qty: 1, unit: 'packs', category: 'Provisions & Pantry' }
+          ingredientSections: [
+            {
+              name: 'Main Ingredients',
+              items: [
+                { name: 'Toor / Masoor Dal', qty: '200', unit: 'g', category: 'Grains, Lentils & Pulses' },
+                { name: 'Whole-Wheat Atta (for Phulkas)', qty: '250', unit: 'g', category: 'Grains, Lentils & Pulses' },
+                { name: 'Fresh Paneer', qty: '200', unit: 'g', category: 'Dairy, Eggs & Bakery' },
+                { name: 'Bhindi / Seasonal Veg & Cucumber', qty: '500', unit: 'g', category: 'Vegetables & Fresh Produce' },
+                { name: 'Ghee, Cumin & Turmeric', qty: '1', unit: 'packs', category: 'Provisions & Pantry' }
+              ]
+            }
           ],
           instructions: [
             'Temper pressure-cooked dal with hot ghee, cumin, garlic, and Kashmiri chili.',
@@ -1598,13 +1892,20 @@
           category: 'Dal & Sabzi Thali',
           nutrients: ['Carb', 'Protein', 'Fibre'],
           proteinTag: 'Lentil / Dal',
+          freezerFriendly: true,
+          freezerNote: 'Freeze cooked chana dal before adding fresh coriander and lemon.',
           imageUrl: 'https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=800&q=80',
           dinnerTip: 'Store cucumber salad separately and warm phulkas fresh on a dry tawa before dinner.',
-          ingredients: [
-            { name: 'Chana Dal & Soya Chunks', qty: 250, unit: 'g', category: 'Grains, Lentils & Pulses' },
-            { name: 'Whole-Wheat Atta', qty: 250, unit: 'g', category: 'Grains, Lentils & Pulses' },
-            { name: 'Cabbage, Tomatoes & Cucumber', qty: 450, unit: 'g', category: 'Vegetables & Fresh Produce' },
-            { name: 'Cumin, Coriander & Ghee', qty: 1, unit: 'packs', category: 'Provisions & Pantry' }
+          ingredientSections: [
+            {
+              name: 'Main Ingredients',
+              items: [
+                { name: 'Chana Dal & Soya Chunks', qty: '250', unit: 'g', category: 'Grains, Lentils & Pulses' },
+                { name: 'Whole-Wheat Atta', qty: '250', unit: 'g', category: 'Grains, Lentils & Pulses' },
+                { name: 'Cabbage, Tomatoes & Cucumber', qty: '450', unit: 'g', category: 'Vegetables & Fresh Produce' },
+                { name: 'Cumin, Coriander & Ghee', qty: '1', unit: 'packs', category: 'Provisions & Pantry' }
+              ]
+            }
           ],
           instructions: [
             'Simmer pressure-cooked chana dal with ginger-garlic tadka and pair with spiced soya chunks and cabbage sabzi.',
@@ -1615,8 +1916,6 @@
             { window: 'Day-Of', text: 'Temper chana dal, sauté soya masala & warm phulkas' }
           ]
         },
-
-        // NEUTRAL SIDES & ACCOMPANIMENTS (For Nutrient Completion)
         {
           id: 'mod-salad',
           title: 'Crisp Garden & Seed Side Salad',
@@ -1624,11 +1923,18 @@
           category: 'Sides & Accompaniments',
           nutrients: ['Fibre'],
           proteinTag: 'None / Neutral Side',
+          freezerFriendly: false,
+          freezerNote: '',
           imageUrl: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80',
           dinnerTip: 'Keep the lemon-herb dressing in a separate small jar and toss only the dinner portion right before eating.',
-          ingredients: [
-            { name: 'Mixed Greens, Cucumber & Cherry Tomatoes', qty: 400, unit: 'g', category: 'Vegetables & Fresh Produce' },
-            { name: 'Pumpkin Seeds, Olive Oil & Lemon', qty: 1, unit: 'packs', category: 'Provisions & Pantry' }
+          ingredientSections: [
+            {
+              name: 'Main Ingredients',
+              items: [
+                { name: 'Mixed Greens, Cucumber & Cherry Tomatoes', qty: '400', unit: 'g', category: 'Vegetables & Fresh Produce' },
+                { name: 'Pumpkin Seeds, Olive Oil & Lemon', qty: '1', unit: 'packs', category: 'Provisions & Pantry' }
+              ]
+            }
           ],
           instructions: [
             'Wash and dry greens; slice cucumber and cherry tomatoes.',
@@ -1645,12 +1951,19 @@
           category: 'Sides & Accompaniments',
           nutrients: ['Carb'],
           proteinTag: 'None / Neutral Side',
+          freezerFriendly: true,
+          freezerNote: 'Portion cooled cooked rice flat in freezer bags; reheat with 1 tbsp water.',
           imageUrl: 'https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=800&q=80',
           dinnerTip: 'Sprinkle 1 tbsp water over rice or warm potatoes in a skillet before serving at dinner.',
-          ingredients: [
-            { name: 'Basmati or Brown Rice', qty: 220, unit: 'g', category: 'Grains, Lentils & Pulses' },
-            { name: 'Baby Potatoes', qty: 300, unit: 'g', category: 'Vegetables & Fresh Produce' },
-            { name: 'Cumin Seeds & Olive Oil', qty: 1, unit: 'packs', category: 'Provisions & Pantry' }
+          ingredientSections: [
+            {
+              name: 'Main Ingredients',
+              items: [
+                { name: 'Basmati or Brown Rice', qty: '220', unit: 'g', category: 'Grains, Lentils & Pulses' },
+                { name: 'Baby Potatoes', qty: '300', unit: 'g', category: 'Vegetables & Fresh Produce' },
+                { name: 'Cumin Seeds & Olive Oil', qty: '1', unit: 'packs', category: 'Provisions & Pantry' }
+              ]
+            }
           ],
           instructions: [
             'Temper cumin seeds in 1 tsp ghee or olive oil, add soaked rice and water, and steam until fluffy.',
@@ -1660,8 +1973,6 @@
             { window: 'Weekly Meal Prep', text: 'Batch-cook herbed jeera rice for weekday plated meals', mergeKey: 'COOK_RICE' }
           ]
         },
-
-        // SUNDAY SPECIAL INDIAN FEAST
         {
           id: 'sun-biryani',
           title: 'Hyderabadi Chicken Dum Biryani',
@@ -1669,14 +1980,26 @@
           category: 'Special Indian Feast',
           nutrients: ['Carb', 'Protein', 'Fibre'],
           proteinTag: 'Chicken',
+          freezerFriendly: true,
+          freezerNote: 'Freezes well after dum cooking; sprinkle water and steam covered when reheating.',
           imageUrl: 'https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=800&q=80',
           dinnerTip: 'Sprinkle 1–2 tbsp water over biryani before steaming covered on low heat; pair with extra cold raita at dinner.',
-          ingredients: [
-            { name: 'Bone-In Chicken (Biryani Cut)', qty: 750, unit: 'g', category: 'Meat, Poultry & Seafood' },
-            { name: 'Aged Basmati Rice', qty: 350, unit: 'g', category: 'Grains, Lentils & Pulses' },
-            { name: 'Greek Yogurt / Curd', qty: 250, unit: 'g', category: 'Dairy, Eggs & Bakery' },
-            { name: 'Onions, Cucumber, Mint & Coriander', qty: 500, unit: 'g', category: 'Vegetables & Fresh Produce' },
-            { name: 'Whole Garam Masala, Saffron & Ghee', qty: 1, unit: 'packs', category: 'Provisions & Pantry' }
+          ingredientSections: [
+            {
+              name: 'Main Ingredients',
+              items: [
+                { name: 'Bone-In Chicken (Biryani Cut)', qty: '750', unit: 'g', category: 'Meat, Poultry & Seafood' },
+                { name: 'Aged Basmati Rice', qty: '350', unit: 'g', category: 'Grains, Lentils & Pulses' },
+                { name: 'Onions, Cucumber, Mint & Coriander', qty: '500', unit: 'g', category: 'Vegetables & Fresh Produce' },
+                { name: 'Whole Garam Masala, Saffron & Ghee', qty: '1', unit: 'packs', category: 'Provisions & Pantry' }
+              ]
+            },
+            {
+              name: 'Biryani Marinade',
+              items: [
+                { name: 'Greek Yogurt / Curd', qty: '250', unit: 'g', category: 'Dairy, Eggs & Bakery' }
+              ]
+            }
           ],
           instructions: [
             'Par-boil soaked basmati rice until 70% cooked with whole spices.',
@@ -1694,13 +2017,20 @@
           category: 'Special Indian Feast',
           nutrients: ['Carb', 'Protein', 'Fibre'],
           proteinTag: 'Paneer',
+          freezerFriendly: false,
+          freezerNote: '',
           imageUrl: 'https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=800&q=80',
           dinnerTip: 'Loosen the rich tomato-cashew gravy with 2 tbsp warm water at dinner and crisp parathas fresh on a dry tawa.',
-          ingredients: [
-            { name: 'Fresh Paneer', qty: 350, unit: 'g', category: 'Dairy, Eggs & Bakery' },
-            { name: 'Whole-Wheat Atta (for Lachha Paratha)', qty: 250, unit: 'g', category: 'Grains, Lentils & Pulses' },
-            { name: 'Tomatoes, Onions & Baby Spinach', qty: 650, unit: 'g', category: 'Vegetables & Fresh Produce' },
-            { name: 'Cashews, Kasuri Methi & Garam Masala', qty: 1, unit: 'packs', category: 'Provisions & Pantry' }
+          ingredientSections: [
+            {
+              name: 'Main Ingredients',
+              items: [
+                { name: 'Fresh Paneer', qty: '350', unit: 'g', category: 'Dairy, Eggs & Bakery' },
+                { name: 'Whole-Wheat Atta (for Lachha Paratha)', qty: '250', unit: 'g', category: 'Grains, Lentils & Pulses' },
+                { name: 'Tomatoes, Onions & Baby Spinach', qty: '650', unit: 'g', category: 'Vegetables & Fresh Produce' },
+                { name: 'Cashews, Kasuri Methi & Garam Masala', qty: '1', unit: 'packs', category: 'Provisions & Pantry' }
+              ]
+            }
           ],
           instructions: [
             'Simmer tomatoes, onions, ginger, garlic, and soaked cashews; blend into a velvety gravy.',
@@ -1781,116 +2111,152 @@
       var calendarView = 'month';
       var calendarCursor = new Date(TODAY_DATE.getFullYear(), TODAY_DATE.getMonth(), TODAY_DATE.getDate());
 
-      function normalizeGroceryCategory(raw) {
-        var s = String(raw || '').toLowerCase();
-        if (s.indexOf('meat') !== -1 || s.indexOf('seafood') !== -1 || s.indexOf('poultry') !== -1) return 'Meat, Poultry & Seafood';
-        if (s.indexOf('veg') !== -1 || s.indexOf('produce') !== -1) return 'Vegetables & Fresh Produce';
-        if (s.indexOf('dairy') !== -1 || s.indexOf('egg') !== -1 || s.indexOf('bakery') !== -1) return 'Dairy, Eggs & Bakery';
-        if (s.indexOf('grain') !== -1 || s.indexOf('lentil') !== -1 || s.indexOf('pulse') !== -1) return 'Grains, Lentils & Pulses';
+      function normalizeGroceryCategory(cat) {
+        var low = String(cat || '').toLowerCase();
+        if (low.indexOf('meat') !== -1 || low.indexOf('poultry') !== -1 || low.indexOf('seafood') !== -1 || low.indexOf('fish') !== -1) return 'Meat, Poultry & Seafood';
+        if (low.indexOf('veg') !== -1 || low.indexOf('produce') !== -1) return 'Vegetables & Fresh Produce';
+        if (low.indexOf('dairy') !== -1 || low.indexOf('egg') !== -1 || low.indexOf('bakery') !== -1) return 'Dairy, Eggs & Bakery';
+        if (low.indexOf('grain') !== -1 || low.indexOf('lentil') !== -1 || low.indexOf('pulse') !== -1 || low.indexOf('rice') !== -1) return 'Grains, Lentils & Pulses';
         return 'Provisions & Pantry';
       }
 
-      function normalizeNutrientsList(rawNutrients, titleStr, ingredientsArr) {
-        if (Array.isArray(rawNutrients) && rawNutrients.length > 0) {
-          var valid = rawNutrients
-            .map(function (n) {
-              var low = String(n || '').trim().toLowerCase();
-              if (low === 'fibre' || low === 'fiber') return 'Fibre';
-              if (low === 'carb' || low === 'carbs') return 'Carb';
-              if (low === 'protein') return 'Protein';
-              return null;
-            })
-            .filter(Boolean);
-          var unique = [];
-          ALL_NUTRIENT_TYPES.forEach(function (nt) {
-            if (valid.indexOf(nt) !== -1) unique.push(nt);
-          });
-          if (unique.length > 0) return unique;
+      function normalizeNutrientsList(raw, title, ings) {
+        if (Array.isArray(raw) && raw.length > 0) {
+          var filtered = raw.filter(function (n) { return ALL_NUTRIENT_TYPES.indexOf(n) !== -1; });
+          if (filtered.length > 0) return filtered;
         }
-        var hay = (String(titleStr || '') + ' ' + (Array.isArray(ingredientsArr) ? ingredientsArr.map(function (i) { return i.name; }).join(' ') : '')).toLowerCase();
+        var hay = (String(title || '') + ' ' + (ings || []).map(function (i) { return i.name; }).join(' ')).toLowerCase();
         var inferred = [];
-        if (/salad|broccoli|spinach|leek|veggie|vegetable|beans|greens|cabbage|carrot|tomato/.test(hay)) inferred.push('Fibre');
-        if (/rice|pasta|spaghetti|noodle|bread|ciabatta|roti|potato|biscuit|toast|biryani|oat/.test(hay)) inferred.push('Carb');
-        if (/chicken|prawn|shrimp|fish|egg|paneer|dal|rajma|meatball|tofu|mutton|chickpea/.test(hay)) inferred.push('Protein');
-        return inferred.length > 0 ? inferred : ['Carb', 'Protein', 'Fibre'];
+        if (/spinach|broccoli|carrot|tomato|pepper|lettuce|cabbage|salad|okra|bhindi|bok choy|pea|corn|leek/.test(hay)) inferred.push('Fibre');
+        if (/rice|bread|sourdough|ciabatta|wrap|pasta|noodle|spaghetti|potato|flour|atta|paratha|pastry|momo|biscuit/.test(hay)) inferred.push('Carb');
+        if (/chicken|fish|prawn|shrimp|dal|lentil|rajma|bean|soya|paneer|tofu|egg|mutton/.test(hay)) inferred.push('Protein');
+        return inferred.length > 0 ? inferred : ['Fibre', 'Carb', 'Protein'];
       }
 
-      function normalizeProteinTag(rawTag, titleStr, ingredientsArr) {
-        var trimmed = String(rawTag || '').trim();
-        if (trimmed) {
-          if (trimmed === 'None') return 'None / Neutral Side';
-          if (trimmed === 'Lentil / Soya / Paneer') {
-            var lowTitle = String(titleStr || '').toLowerCase();
-            if (/\bsoya\b/.test(lowTitle)) return 'Soya';
-            if (/\bpaneer\b/.test(lowTitle)) return 'Paneer';
-            return 'Lentil / Dal';
-          }
-          return trimmed;
-        }
-        var hay = (
-          String(titleStr || '') + ' ' +
-          (Array.isArray(ingredientsArr) ? ingredientsArr.map(function (i) { return i.name; }).join(' ') : '')
-        ).toLowerCase();
-        if (/\b(prawn|prawns|shrimp|shrimps)\b/.test(hay)) return 'Prawn';
-        if (/\b(fish|salmon|bhetki|snapper|cod|tuna|tilapia|mackerel|hilsa|pomfret|rohu|katla)\b/.test(hay)) return 'Fish';
-        if (/\b(chicken|meatball|meatballs)\b/.test(hay)) return 'Chicken';
-        if (/\b(mutton|lamb|goat)\b/.test(hay)) return 'Mutton / Lamb';
-        if (/\bpaneer\b/.test(hay)) return 'Paneer';
-        if (/\b(soya|soy)\b/.test(hay)) return 'Soya';
-        if (/\btofu\b/.test(hay)) return 'Tofu';
-        if (/\b(dal|lentil|lentils|rajma|beans|chickpea|chickpeas|chana|edamame)\b/.test(hay)) return 'Lentil / Dal';
-        if (/\b(egg|eggs)\b/.test(hay)) return 'Egg';
+      function normalizeProteinTag(rawTag, title, ings) {
+        if (rawTag && typeof rawTag === 'string' && rawTag.trim()) return rawTag.trim();
+        var hay = (String(title || '') + ' ' + (ings || []).map(function (i) { return i.name; }).join(' ')).toLowerCase();
+        if (/chicken/.test(hay)) return 'Chicken';
+        if (/prawn|shrimp/.test(hay)) return 'Prawn';
+        if (/fish|salmon|snapper|bhetki/.test(hay)) return 'Fish';
+        if (/paneer/.test(hay)) return 'Paneer';
+        if (/soya/.test(hay)) return 'Soya';
+        if (/dal|lentil|rajma|chana|bean/.test(hay)) return 'Lentil / Dal';
+        if (/egg/.test(hay)) return 'Egg';
+        if (/mutton|lamb/.test(hay)) return 'Mutton / Lamb';
+        if (/tofu/.test(hay)) return 'Tofu';
         return 'None / Neutral Side';
       }
 
       function isNeutralProteinTag(tag) {
-        var low = String(tag || '').trim().toLowerCase();
-        return !low || low === 'none' || low === 'none / neutral side' || low.indexOf('neutral') !== -1;
+        var low = String(tag || '').toLowerCase();
+        return !low || low.indexOf('none') !== -1 || low.indexOf('neutral') !== -1;
       }
 
       function getRandomizerQuotaBucket(tag) {
-        var low = String(tag || '').trim().toLowerCase();
+        var low = String(tag || '').toLowerCase();
         if (low.indexOf('chicken') !== -1) return 'Chicken';
         if (low.indexOf('fish') !== -1) return 'Fish';
         if (low.indexOf('prawn') !== -1 || low.indexOf('shrimp') !== -1) return 'Prawn';
-        if (
-          low.indexOf('lentil') !== -1 ||
-          low.indexOf('dal') !== -1 ||
-          low.indexOf('soya') !== -1 ||
-          low.indexOf('soy') !== -1 ||
-          low.indexOf('paneer') !== -1 ||
-          low.indexOf('tofu') !== -1 ||
-          low.indexOf('chickpea') !== -1 ||
-          low.indexOf('bean') !== -1
-        ) {
+        if (low.indexOf('lentil') !== -1 || low.indexOf('dal') !== -1 || low.indexOf('soya') !== -1 || low.indexOf('paneer') !== -1 || low.indexOf('tofu') !== -1 || low.indexOf('chickpea') !== -1) {
           return 'Lentil / Soya / Paneer';
         }
+        return 'Other';
+      }
+
+      function parseQuantity(raw) {
+        if (typeof raw === 'number' && !isNaN(raw)) return raw;
+        var s = String(raw == null ? '' : raw).trim();
+        if (!s) return null;
+        var mixed = s.match(/^(\d+)\s+(\d+)\s*\/\s*(\d+)$/);
+        if (mixed) {
+          var denM = Number(mixed[3]);
+          return denM ? (Number(mixed[1]) + Number(mixed[2]) / denM) : null;
+        }
+        var frac = s.match(/^(\d+)\s*\/\s*(\d+)$/);
+        if (frac) {
+          var denF = Number(frac[2]);
+          return denF ? (Number(frac[1]) / denF) : null;
+        }
+        if (/^\d+(\.\d+)?$/.test(s)) return parseFloat(s);
         return null;
       }
 
-      function buildDefaultState() {
-        var defaultPlans = {};
-        defaultPlans[CURRENT_WEEK_KEY] = {
-          Monday: ['bf-biscuits', 'mon-momo'],
-          Tuesday: ['bf-shakshuka', 'tue-rajma'],
-          Wednesday: ['bf-scrambled', 'wed-chicken-sub'],
-          Thursday: ['bf-biscuits', 'thu-prawn-noodles'],
-          Friday: ['bf-shakshuka', 'fri-fish-fillet', 'mod-herb-rice', 'mod-salad'],
-          Saturday: ['bf-scrambled', 'sat-dal-thali'],
-          Sunday: ['bf-biscuits', 'sun-biryani']
+      function formatQuantity(val) {
+        if (typeof val !== 'number' || isNaN(val)) return String(val == null ? '' : val);
+        var rounded = Math.round(val * 100) / 100;
+        var whole = Math.floor(rounded);
+        var rem = rounded - whole;
+        var fracs = [
+          { d: 0.25, s: '1/4' },
+          { d: 0.33, s: '1/3' },
+          { d: 0.5, s: '1/2' },
+          { d: 0.67, s: '2/3' },
+          { d: 0.75, s: '3/4' }
+        ];
+        for (var i = 0; i < fracs.length; i++) {
+          if (Math.abs(rem - fracs[i].d) < 0.03) {
+            return whole > 0 ? (whole + ' ' + fracs[i].s) : fracs[i].s;
+          }
+        }
+        return String(rounded);
+      }
+
+      function getAllIngredientsFromRecipe(rec) {
+        if (!rec) return [];
+        if (Array.isArray(rec.ingredientSections) && rec.ingredientSections.length > 0) {
+          var out = [];
+          rec.ingredientSections.forEach(function (sec) {
+            (Array.isArray(sec.items) ? sec.items : []).forEach(function (it) { out.push(it); });
+          });
+          return out;
+        }
+        return Array.isArray(rec.ingredients) ? rec.ingredients : [];
+      }
+
+      function compressImageFileToDataUrl(file, maxDim, callback) {
+        var reader = new FileReader();
+        reader.onload = function (ev) {
+          var img = new Image();
+          img.onload = function () {
+            var w = img.width;
+            var h = img.height;
+            if (w > maxDim || h > maxDim) {
+              if (w >= h) { h = Math.round((h * maxDim) / w); w = maxDim; }
+              else { w = Math.round((w * maxDim) / h); h = maxDim; }
+            }
+            var canvas = document.createElement('canvas');
+            canvas.width = w;
+            canvas.height = h;
+            var ctx = canvas.getContext('2d');
+            ctx.drawImage(img, 0, 0, w, h);
+            try { callback(canvas.toDataURL('image/jpeg', 0.8)); }
+            catch (err) { callback(ev.target.result || ''); }
+          };
+          img.onerror = function () { callback(ev.target.result || ''); };
+          img.src = ev.target.result;
         };
+        reader.readAsDataURL(file);
+      }
+
+      function buildDefaultState() {
+        var dayMap = {};
+        DAYS_TEMPLATE.forEach(function (d) { dayMap[d.key] = d.defaultCategory; });
+        var defaultPlan = {
+          Monday: ['bf-biscuits', 'mon-tomato'],
+          Tuesday: ['bf-scrambled', 'tue-rajma'],
+          Wednesday: ['bf-shakshuka', 'wed-chicken-sub'],
+          Thursday: ['bf-scrambled', 'thu-prawn-noodles'],
+          Friday: ['bf-biscuits', 'fri-fish-fillet', 'mod-herb-rice', 'mod-salad'],
+          Saturday: ['sat-dal-thali'],
+          Sunday: ['sun-biryani']
+        };
+        var weekPlans = {};
+        weekPlans[CURRENT_WEEK_KEY] = defaultPlan;
         return {
           recipes: JSON.parse(JSON.stringify(DEFAULT_RECIPES)),
-          weekPlans: defaultPlans,
-          dayArchetypes: {
-            Monday: 'Soup Day',
-            Tuesday: 'Bowl Day',
-            Wednesday: 'Sandwich / Wrap Day',
-            Thursday: 'Pasta & Noodle Day',
-            Friday: 'Plated Protein Day',
-            Saturday: 'Dal & Sabzi Thali',
-            Sunday: 'Special Indian Feast'
-          },
+          weekPlans: weekPlans,
+          dayArchetypes: dayMap,
           ingredientUnits: DEFAULT_INGREDIENT_UNITS.slice(),
           shoppingUnits: DEFAULT_SHOPPING_UNITS.slice(),
           mealTypes: DEFAULT_MEAL_TYPES.slice(),
@@ -1919,38 +2285,63 @@
                 var resolvedTip = (typeof r.dinnerTip === 'string' && r.dinnerTip.trim())
                   ? r.dinnerTip.trim()
                   : (defaultMatch && defaultMatch.dinnerTip ? defaultMatch.dinnerTip : '');
-                var normalizedIngs = Array.isArray(r.ingredients)
-                  ? r.ingredients.map(function (ing) {
-                      return {
-                        name: String(ing.name || ''),
-                        qty: Number(ing.qty) || 1,
-                        unit: String(ing.unit || 'g'),
-                        category: normalizeGroceryCategory(ing.category)
-                      };
-                    })
-                  : [];
-                var resolvedNutrients = normalizeNutrientsList(
-                  (Array.isArray(r.nutrients) && r.nutrients.length > 0)
-                    ? r.nutrients
-                    : (defaultMatch ? defaultMatch.nutrients : null),
-                  r.title,
-                  normalizedIngs
-                );
-                var resolvedProteinTag = normalizeProteinTag(
-                  r.proteinTag || (defaultMatch ? defaultMatch.proteinTag : null),
-                  r.title,
-                  normalizedIngs
-                );
+
+                var normalizedSections = [];
+                if (Array.isArray(r.ingredientSections) && r.ingredientSections.length > 0) {
+                  normalizedSections = r.ingredientSections.map(function (sec) {
+                    return {
+                      name: String(sec.name || 'Main Ingredients').trim() || 'Main Ingredients',
+                      items: Array.isArray(sec.items)
+                        ? sec.items.map(function (ing) {
+                            return {
+                              name: String(ing.name || ''),
+                              qty: String(ing.qty == null ? '1' : ing.qty),
+                              unit: String(ing.unit || 'g'),
+                              category: normalizeGroceryCategory(ing.category)
+                            };
+                          })
+                        : []
+                    };
+                  });
+                } else {
+                  var flatIngs = Array.isArray(r.ingredients)
+                    ? r.ingredients.map(function (ing) {
+                        return {
+                          name: String(ing.name || ''),
+                          qty: String(ing.qty == null ? '1' : ing.qty),
+                          unit: String(ing.unit || 'g'),
+                          category: normalizeGroceryCategory(ing.category)
+                        };
+                      })
+                    : [];
+                  normalizedSections = [{ name: 'Main Ingredients', items: flatIngs }];
+                }
+
+                var flatAll = [];
+                normalizedSections.forEach(function (sec) {
+                  sec.items.forEach(function (it) { flatAll.push(it); });
+                });
+
+                var defaultFreezer = /soup|chili|rajma|dal|biryani|meatball|shakshuka|biscuit|sauce|pot pie/i.test(String(r.title || ''));
+                var resolvedFreezerFriendly = typeof r.freezerFriendly === 'boolean' ? r.freezerFriendly : defaultFreezer;
+                var resolvedFreezerNote = (typeof r.freezerNote === 'string' && r.freezerNote.trim())
+                  ? r.freezerNote.trim()
+                  : (resolvedFreezerFriendly ? 'Batch-prep base and freeze in airtight portion containers; add fresh broth/garnishes when reheating.' : '');
+
                 return {
                   id: String(r.id || ('rec-' + Math.random().toString(36).slice(2))),
                   title: String(r.title || 'Untitled Recipe'),
                   mealType: String(r.mealType || 'Lunch / Dinner'),
                   category: String(r.category || 'Soup Day'),
-                  nutrients: resolvedNutrients,
-                  proteinTag: resolvedProteinTag,
+                  nutrients: normalizeNutrientsList(r.nutrients || (defaultMatch ? defaultMatch.nutrients : null), r.title, flatAll),
+                  proteinTag: normalizeProteinTag(r.proteinTag || (defaultMatch ? defaultMatch.proteinTag : null), r.title, flatAll),
+                  freezerFriendly: resolvedFreezerFriendly,
+                  freezerNote: resolvedFreezerNote,
                   imageUrl: String(r.imageUrl || ''),
+                  recipeCardImage: String(r.recipeCardImage || ''),
                   dinnerTip: resolvedTip,
-                  ingredients: normalizedIngs,
+                  ingredients: flatAll,
+                  ingredientSections: normalizedSections,
                   instructions: Array.isArray(r.instructions) ? r.instructions.map(String) : [],
                   prepTasks: Array.isArray(r.prepTasks)
                     ? r.prepTasks.map(function (pt) {
@@ -2007,9 +2398,7 @@
         el.textContent = msg;
         el.classList.add('show');
         clearTimeout(el._timer);
-        el._timer = setTimeout(function () {
-          el.classList.remove('show');
-        }, 2800);
+        el._timer = setTimeout(function () { el.classList.remove('show'); }, 2800);
       }
 
       function getDayArchetype(dayKey) {
@@ -2054,7 +2443,6 @@
         renderApp();
       }
 
-      // Header & Week Controls
       function renderHeader() {
         var todayEl = document.getElementById('liveTodayBadge');
         if (todayEl) {
@@ -2071,7 +2459,6 @@
         }
       }
 
-      // Tab 1: Weekly Plan
       function renderPlanner() {
         var grid = document.getElementById('plannerGrid');
         if (!grid) return;
@@ -2099,13 +2486,14 @@
           var mealsHtml = dayRecipes.length === 0
             ? '<div style="font-size:0.8rem;color:var(--ink-muted);padding:8px 0;">No items planned yet. Add a dish below.</div>'
             : dayRecipes.map(function (rec) {
-                var nuts = normalizeNutrientsList(rec.nutrients, rec.title, rec.ingredients).join(' • ');
-                var pTag = normalizeProteinTag(rec.proteinTag, rec.title, rec.ingredients);
+                var allIngs = getAllIngredientsFromRecipe(rec);
+                var nuts = normalizeNutrientsList(rec.nutrients, rec.title, allIngs).join(' • ');
+                var pTag = normalizeProteinTag(rec.proteinTag, rec.title, allIngs);
                 var pMeta = (rec.mealType !== 'Breakfast' && !isNeutralProteinTag(pTag)) ? (' &middot; ' + pTag) : '';
                 return (
                   '<div class="meal-item">' +
                     '<div class="meal-item-info" data-action="view-recipe" data-recipe-id="' + escapeHtml(rec.id) + '">' +
-                      '<span class="meal-item-title">' + escapeHtml(rec.title) + '</span>' +
+                      '<span class="meal-item-title">' + (rec.freezerFriendly ? '&#10052;&#65039; ' : '') + escapeHtml(rec.title) + '</span>' +
                       '<span class="meal-item-meta">' + escapeHtml(rec.mealType) + pMeta + ' &middot; ' + escapeHtml(nuts) + '</span>' +
                     '</div>' +
                     '<button type="button" class="remove-btn" title="Remove" data-action="remove-day-recipe" data-day="' + escapeHtml(d.key) + '" data-recipe-id="' + escapeHtml(rec.id) + '">&times;</button>' +
@@ -2113,69 +2501,58 @@
                 );
               }).join('');
 
-          var catOptions = state.recipes.filter(function (r) { return r.category === arch && r.mealType !== 'Breakfast'; });
-          var bfOptions = state.recipes.filter(function (r) { return r.mealType === 'Breakfast'; });
-          var otherOptions = state.recipes.filter(function (r) { return r.category !== arch && r.mealType !== 'Breakfast'; });
+          var tipsList = dayRecipes.filter(function (r) { return r.dinnerTip && r.dinnerTip.trim(); });
+          var tipHtml = tipsList.length > 0
+            ? '<div class="dinner-tip-box"><strong>Lunch &rarr; Dinner Tip:</strong> ' +
+              tipsList.map(function (r) { return escapeHtml(r.dinnerTip); }).join(' • ') +
+              '</div>'
+            : '<div class="dinner-tip-box" style="opacity:0.75;"><strong>Lunch &rarr; Dinner Tip:</strong> Select a recipe to see its carryover &amp; reheating tip.</div>';
 
-          var selectHtml =
-            '<select class="control-select" style="width:100%;position:relative;z-index:2;" data-action="add-day-recipe" data-day="' + escapeHtml(d.key) + '">' +
-              '<option value="">+ Add item to ' + escapeHtml(d.key) + '...</option>' +
-              '<optgroup label="' + escapeHtml(arch) + ' Recipes">' +
-                catOptions.map(function (r) { return '<option value="' + escapeHtml(r.id) + '">' + escapeHtml(r.title) + '</option>'; }).join('') +
-              '</optgroup>' +
-              '<optgroup label="Breakfast Recipes">' +
-                bfOptions.map(function (r) { return '<option value="' + escapeHtml(r.id) + '">' + escapeHtml(r.title) + '</option>'; }).join('') +
-              '</optgroup>' +
-              '<optgroup label="Other Dishes &amp; Sides">' +
-                otherOptions.map(function (r) { return '<option value="' + escapeHtml(r.id) + '">' + escapeHtml(r.title) + ' (' + escapeHtml(r.category) + ')</option>'; }).join('') +
-              '</optgroup>' +
-            '</select>';
+          var catRecs = state.recipes.filter(function (r) { return r.category === arch; });
+          var bfRecs = state.recipes.filter(function (r) { return r.mealType === 'Breakfast' && r.category !== arch; });
+          var otherRecs = state.recipes.filter(function (r) { return r.category !== arch && r.mealType !== 'Breakfast'; });
 
-          var lunchItems = dayRecipes.filter(function (r) { return r.mealType !== 'Breakfast'; });
-          var tips = lunchItems
-            .filter(function (r) { return r.dinnerTip; })
-            .map(function (r) {
-              return lunchItems.length > 1
-                ? ('<strong>' + escapeHtml(r.title) + ':</strong> ' + escapeHtml(r.dinnerTip))
-                : escapeHtml(r.dinnerTip);
-            });
-
-          var fallbackTip = 'Portion half for lunch and store fresh garnishes separately for dinner.';
-          var tipHtml =
-            '<div class="dinner-tip-box">' +
-              '<strong>Lunch &rarr; Dinner Tip:</strong> ' +
-              (tips.length > 0 ? tips.join(' &bull; ') : fallbackTip) +
-            '</div>';
+          function optsFrom(arr) {
+            return arr.map(function (r) {
+              return '<option value="' + escapeHtml(r.id) + '">' + (r.freezerFriendly ? '❄️ ' : '') + escapeHtml(r.title) + '</option>';
+            }).join('');
+          }
 
           return (
-            '<article class="cottage-card" style="' + (dayIso === TODAY_ISO ? 'border-color:var(--primary);' : '') + '">' +
+            '<div class="cottage-card">' +
               '<div class="day-card-header">' +
                 '<div>' +
-                  '<h3 class="day-name">' + escapeHtml(d.key) + (dayIso === TODAY_ISO ? ' <span class="pill pill-primary">Today</span>' : '') + '</h3>' +
-                  '<span class="day-date-sub">' + escapeHtml(dateNice) + '</span>' +
+                  '<h3 class="day-name">' + escapeHtml(d.key) + '</h3>' +
+                  '<span class="day-date-sub">' + escapeHtml(dateNice) + (dayIso === TODAY_ISO ? ' &bull; Today' : '') + '</span>' +
                 '</div>' +
                 '<span class="pill ' + pillClass + '">' + escapeHtml(arch) + '</span>' +
               '</div>' +
               '<div class="meal-list">' + mealsHtml + '</div>' +
-              selectHtml +
+              '<select class="control-select" style="width:100%;position:relative;z-index:2;" data-action="add-day-recipe" data-day="' + escapeHtml(d.key) + '">' +
+                '<option value="">+ Add item to ' + escapeHtml(d.key) + '...</option>' +
+                (catRecs.length ? '<optgroup label="Day Category Recipes (' + escapeHtml(arch) + ')">' + optsFrom(catRecs) + '</optgroup>' : '') +
+                (bfRecs.length ? '<optgroup label="Breakfast Recipes">' + optsFrom(bfRecs) + '</optgroup>' : '') +
+                (otherRecs.length ? '<optgroup label="Other Dishes &amp; Sides">' + optsFrom(otherRecs) + '</optgroup>' : '') +
+              '</select>' +
               tipHtml +
-            '</article>'
+            '</div>'
           );
         }).join('');
       }
 
-      // Tab 2: Recipes
       function renderRecipes() {
         var grid = document.getElementById('recipesGrid');
         var mealFilter = document.getElementById('recipeMealTypeFilter');
         var catFilter = document.getElementById('recipeCategoryFilter');
         var protFilter = document.getElementById('recipeProteinFilter');
+        var freezerFilter = document.getElementById('recipeFreezerFilter');
         var searchInput = document.getElementById('recipeSearchInput');
         if (!grid || !mealFilter || !catFilter) return;
 
         var curMeal = mealFilter.value || 'ALL';
         var curCat = catFilter.value || 'ALL';
         var curProt = protFilter ? (protFilter.value || 'ALL') : 'ALL';
+        var onlyFreezer = freezerFilter ? !!freezerFilter.checked : false;
         var q = (searchInput ? searchInput.value : '').trim().toLowerCase();
 
         mealFilter.innerHTML = '<option value="ALL">All Meal Types</option>' +
@@ -2191,7 +2568,7 @@
         if (protFilter) {
           var allProtOptions = state.proteinSources.slice();
           state.recipes.forEach(function (r) {
-            var t = normalizeProteinTag(r.proteinTag, r.title, r.ingredients);
+            var t = normalizeProteinTag(r.proteinTag, r.title, getAllIngredientsFromRecipe(r));
             if (t && allProtOptions.indexOf(t) === -1) allProtOptions.push(t);
           });
           protFilter.innerHTML = '<option value="ALL">All Protein Sources</option>' +
@@ -2203,10 +2580,12 @@
         var filtered = state.recipes.filter(function (rec) {
           if (curMeal !== 'ALL' && rec.mealType !== curMeal) return false;
           if (curCat !== 'ALL' && rec.category !== curCat) return false;
-          var pTag = normalizeProteinTag(rec.proteinTag, rec.title, rec.ingredients);
+          if (onlyFreezer && !rec.freezerFriendly) return false;
+          var allIngs = getAllIngredientsFromRecipe(rec);
+          var pTag = normalizeProteinTag(rec.proteinTag, rec.title, allIngs);
           if (curProt !== 'ALL' && pTag !== curProt) return false;
           if (q) {
-            var hay = (rec.title + ' ' + rec.category + ' ' + pTag + ' ' + (rec.ingredients || []).map(function (i) { return i.name; }).join(' ')).toLowerCase();
+            var hay = (rec.title + ' ' + rec.category + ' ' + pTag + ' ' + allIngs.map(function (i) { return i.name; }).join(' ')).toLowerCase();
             if (hay.indexOf(q) === -1) return false;
           }
           return true;
@@ -2217,51 +2596,83 @@
           return;
         }
 
-        grid.innerHTML = filtered.map(function (rec) {
-          var ingCount = Array.isArray(rec.ingredients) ? rec.ingredients.length : 0;
-          var stepCount = Array.isArray(rec.instructions) ? rec.instructions.length : 0;
-          var nutrientsList = normalizeNutrientsList(rec.nutrients, rec.title, rec.ingredients);
-          var pTag = normalizeProteinTag(rec.proteinTag, rec.title, rec.ingredients);
+        var orderedCategories = state.categories.map(function (c) { return c.name; });
+        filtered.forEach(function (r) {
+          if (orderedCategories.indexOf(r.category) === -1) orderedCategories.push(r.category);
+        });
 
-          var nutrientPillsHtml = nutrientsList.map(function (nt) {
-            var cls = nt === 'Fibre' ? 'pill-primary' : (nt === 'Carb' ? 'pill-honey' : 'pill-terracotta');
-            return '<span class="pill ' + cls + '">' + escapeHtml(nt) + '</span>';
+        grid.innerHTML = orderedCategories.map(function (catName) {
+          var catRecipes = filtered.filter(function (r) { return r.category === catName; });
+          if (catRecipes.length === 0) return '';
+
+          var toneCls = getCategoryToneClass(catName);
+          var cardsHtml = catRecipes.map(function (rec) {
+            var allIngs = getAllIngredientsFromRecipe(rec);
+            var ingCount = allIngs.length;
+            var stepCount = Array.isArray(rec.instructions) ? rec.instructions.length : 0;
+            var nutrientsList = normalizeNutrientsList(rec.nutrients, rec.title, allIngs);
+            var pTag = normalizeProteinTag(rec.proteinTag, rec.title, allIngs);
+
+            var nutrientPillsHtml = nutrientsList.map(function (nt) {
+              var cls = nt === 'Fibre' ? 'pill-primary' : (nt === 'Carb' ? 'pill-honey' : 'pill-terracotta');
+              return '<span class="pill ' + cls + '">' + escapeHtml(nt) + '</span>';
+            }).join('');
+
+            var proteinPillHtml = !isNeutralProteinTag(pTag)
+              ? '<span class="pill ' + getProteinPillClass(pTag) + '">' + escapeHtml(pTag) + '</span>'
+              : '';
+
+            var freezerPillHtml = rec.freezerFriendly
+              ? '<span class="pill pill-cornflower">&#10052;&#65039; Freezer-Friendly</span>'
+              : '';
+
+            var cardPhotoBadge = rec.recipeCardImage
+              ? '<span class="pill pill-lavender">&#128247; Recipe Card</span>'
+              : '';
+
+            var thumbHtml = rec.imageUrl
+              ? '<img src="' + escapeHtml(rec.imageUrl) + '" alt="' + escapeHtml(rec.title) + '" onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'block\';" /><div class="recipe-fallback-badge" style="display:none;">&#127807; ' + escapeHtml(rec.category) + '</div>'
+              : '<div class="recipe-fallback-badge">&#127807; ' + escapeHtml(rec.category) + '</div>';
+
+            return (
+              '<article class="recipe-card">' +
+                '<div class="recipe-thumb" data-action="view-recipe" data-recipe-id="' + escapeHtml(rec.id) + '">' + thumbHtml + '</div>' +
+                '<div class="recipe-body">' +
+                  '<div>' +
+                    '<div class="recipe-meta-row">' +
+                      '<span class="pill">' + escapeHtml(rec.mealType) + '</span>' +
+                      proteinPillHtml +
+                      freezerPillHtml +
+                      cardPhotoBadge +
+                    '</div>' +
+                    '<h3 class="recipe-title" data-action="view-recipe" data-recipe-id="' + escapeHtml(rec.id) + '">' + escapeHtml(rec.title) + '</h3>' +
+                    '<div class="recipe-meta-row" style="margin-top:8px;margin-bottom:0;">' + nutrientPillsHtml + '</div>' +
+                    '<div class="recipe-stats">' + ingCount + ' ingredients &bull; ' + stepCount + ' steps</div>' +
+                  '</div>' +
+                  '<div class="recipe-actions">' +
+                    '<button type="button" class="btn btn-sm" style="flex:1;" data-action="view-recipe" data-recipe-id="' + escapeHtml(rec.id) + '">View</button>' +
+                    '<button type="button" class="btn btn-sm" style="flex:1;" data-action="edit-recipe" data-recipe-id="' + escapeHtml(rec.id) + '">Edit</button>' +
+                    '<button type="button" class="btn btn-rose btn-sm" data-action="delete-recipe" data-recipe-id="' + escapeHtml(rec.id) + '">&times;</button>' +
+                  '</div>' +
+                '</div>' +
+              '</article>'
+            );
           }).join('');
 
-          var proteinPillHtml = !isNeutralProteinTag(pTag)
-            ? '<span class="pill ' + getProteinPillClass(pTag) + '">' + escapeHtml(pTag) + '</span>'
-            : '';
-
-          var thumbHtml = rec.imageUrl
-            ? '<img src="' + escapeHtml(rec.imageUrl) + '" alt="' + escapeHtml(rec.title) + '" onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'block\';" /><div class="recipe-fallback-badge" style="display:none;">&#127807; ' + escapeHtml(rec.category) + '</div>'
-            : '<div class="recipe-fallback-badge">&#127807; ' + escapeHtml(rec.category) + '</div>';
-
           return (
-            '<article class="recipe-card">' +
-              '<div class="recipe-thumb" data-action="view-recipe" data-recipe-id="' + escapeHtml(rec.id) + '">' + thumbHtml + '</div>' +
-              '<div class="recipe-body">' +
-                '<div>' +
-                  '<div class="recipe-meta-row">' +
-                    '<span class="pill pill-primary">' + escapeHtml(rec.category) + '</span>' +
-                    '<span class="pill">' + escapeHtml(rec.mealType) + '</span>' +
-                    proteinPillHtml +
-                  '</div>' +
-                  '<h3 class="recipe-title" data-action="view-recipe" data-recipe-id="' + escapeHtml(rec.id) + '">' + escapeHtml(rec.title) + '</h3>' +
-                  '<div class="recipe-meta-row" style="margin-top:8px;margin-bottom:0;">' + nutrientPillsHtml + '</div>' +
-                  '<div class="recipe-stats">' + ingCount + ' ingredients &bull; ' + stepCount + ' steps</div>' +
-                '</div>' +
-                '<div class="recipe-actions">' +
-                  '<button type="button" class="btn btn-sm" style="flex:1;" data-action="view-recipe" data-recipe-id="' + escapeHtml(rec.id) + '">View</button>' +
-                  '<button type="button" class="btn btn-sm" style="flex:1;" data-action="edit-recipe" data-recipe-id="' + escapeHtml(rec.id) + '">Edit</button>' +
-                  '<button type="button" class="btn btn-rose btn-sm" data-action="delete-recipe" data-recipe-id="' + escapeHtml(rec.id) + '">&times;</button>' +
-                '</div>' +
+            '<section class="recipe-group-section">' +
+              '<div class="recipe-group-header">' +
+                '<h3 class="recipe-group-title">' +
+                  '<span class="pill ' + toneCls + '" style="font-size:0.78rem;padding:4px 11px;">' + escapeHtml(catName) + '</span>' +
+                '</h3>' +
+                '<span class="day-date-sub">' + catRecipes.length + ' ' + (catRecipes.length === 1 ? 'recipe' : 'recipes') + '</span>' +
               '</div>' +
-            '</article>'
+              '<div class="recipes-grid">' + cardsHtml + '</div>' +
+            '</section>'
           );
         }).join('');
       }
 
-      // Compile Tasks for a Given Week Key
       function compileTasksForWeek(weekKey) {
         var weekObj = CALENDAR_WEEKS.find(function (w) { return w.key === weekKey; });
         var mondayDate = weekObj ? weekObj.monday : parseIsoDate(weekKey);
@@ -2328,21 +2739,12 @@
         Object.keys(mergedPrepMap).forEach(function (mk) {
           var item = mergedPrepMap[mk];
           var suffix = item.days.length > 1 ? (' [Batch for ' + item.days.join(' & ') + ']') : (' [' + item.days[0] + ']');
-          weeklyPrepList.unshift({
-            id: item.id,
-            text: item.text + suffix,
-            dateIso: item.dateIso
-          });
+          weeklyPrepList.unshift({ id: item.id, text: item.text + suffix, dateIso: item.dateIso });
         });
 
-        return {
-          weeklyPrep: weeklyPrepList,
-          nightBefore: nightBeforeList,
-          dayOf: dayOfList
-        };
+        return { weeklyPrep: weeklyPrepList, nightBefore: nightBeforeList, dayOf: dayOfList };
       }
 
-      // Tab 3: Tasks
       function renderTasks() {
         var container = document.getElementById('tasksContainer');
         if (!container) return;
@@ -2398,7 +2800,6 @@
           renderTaskSection('Daily & Day-Of Tasks', 'Custom daily tasks and fresh day-of cooking steps', combinedDaily, 'pill-cornflower');
       }
 
-      // Tab 4: Grocery & Provisions
       function getAggregatedShopping(weekKey) {
         var plan = ensureWeekPlan(weekKey);
         var map = {};
@@ -2407,24 +2808,33 @@
           var rIds = Array.isArray(plan[d.key]) ? plan[d.key] : [];
           rIds.forEach(function (rid) {
             var rec = state.recipes.find(function (r) { return r.id === rid; });
-            if (!rec || !Array.isArray(rec.ingredients)) return;
-            rec.ingredients.forEach(function (ing) {
+            if (!rec) return;
+            var allIngs = getAllIngredientsFromRecipe(rec);
+            allIngs.forEach(function (ing) {
+              if (!ing || !ing.name || !String(ing.name).trim()) return;
               var cat = normalizeGroceryCategory(ing.category);
-              var key = cat + '::' + ing.name.trim().toLowerCase();
+              var key = cat + '::' + String(ing.name).trim().toLowerCase();
+              var parsedQty = parseQuantity(ing.qty);
               if (!map[key]) {
                 map[key] = {
                   key: key,
-                  name: ing.name.trim(),
-                  qty: 0,
+                  name: String(ing.name).trim(),
+                  numQty: parsedQty !== null ? parsedQty : 0,
+                  hasNumeric: parsedQty !== null,
+                  rawQty: String(ing.qty == null ? '1' : ing.qty).trim(),
                   unit: ing.unit || 'g',
                   category: cat,
                   isCustom: false
                 };
-              }
-              if (map[key].unit === ing.unit) {
-                map[key].qty += Number(ing.qty) || 1;
               } else {
-                map[key].qty += 1;
+                if (parsedQty !== null && map[key].hasNumeric) {
+                  map[key].numQty += parsedQty;
+                } else if (parsedQty !== null && !map[key].hasNumeric) {
+                  map[key].numQty = parsedQty;
+                  map[key].hasNumeric = true;
+                } else if (!map[key].hasNumeric && String(ing.qty || '').trim()) {
+                  map[key].rawQty = String(ing.qty).trim();
+                }
               }
             });
           });
@@ -2432,10 +2842,13 @@
 
         var quickList = Array.isArray(state.quickShopItems[weekKey]) ? state.quickShopItems[weekKey] : [];
         quickList.forEach(function (qi) {
+          var pq = parseQuantity(qi.qty);
           map[qi.key] = {
             key: qi.key,
             name: qi.name,
-            qty: Number(qi.qty) || 1,
+            numQty: pq !== null ? pq : 0,
+            hasNumeric: pq !== null,
+            rawQty: String(qi.qty == null ? '1' : qi.qty),
             unit: qi.unit || 'packs',
             category: normalizeGroceryCategory(qi.category),
             isCustom: true
@@ -2443,14 +2856,22 @@
         });
 
         var overrides = state.groceryOverrides[weekKey] || {};
-        Object.keys(map).forEach(function (k) {
+        return Object.keys(map).map(function (k) {
+          var it = map[k];
+          var finalQty = it.hasNumeric ? formatQuantity(it.numQty) : it.rawQty;
           if (overrides[k]) {
-            if (overrides[k].qty != null) map[k].qty = overrides[k].qty;
-            if (overrides[k].unit) map[k].unit = overrides[k].unit;
+            if (overrides[k].qty != null && String(overrides[k].qty).trim() !== '') finalQty = String(overrides[k].qty);
+            if (overrides[k].unit) it.unit = overrides[k].unit;
           }
+          return {
+            key: it.key,
+            name: it.name,
+            qty: finalQty,
+            unit: it.unit,
+            category: it.category,
+            isCustom: it.isCustom
+          };
         });
-
-        return Object.keys(map).map(function (k) { return map[k]; });
       }
 
       function renderGrocery() {
@@ -2482,7 +2903,7 @@
                 '<span class="grocery-name">' + escapeHtml(it.name) + '</span>' +
               '</label>' +
               '<div style="display:flex;align-items:center;gap:6px;">' +
-                '<input type="number" class="control-input qty-input" value="' + escapeHtml(it.qty) + '" min="0" step="0.1" data-action="change-grocery-qty" data-item-key="' + escapeHtml(it.key) + '" />' +
+                '<input type="text" class="control-input qty-input" value="' + escapeHtml(it.qty) + '" placeholder="1/2" data-action="change-grocery-qty" data-item-key="' + escapeHtml(it.key) + '" />' +
                 '<select class="control-select" style="padding:5px 7px;font-size:0.78rem;" data-action="change-grocery-unit" data-item-key="' + escapeHtml(it.key) + '">' +
                   unitOptions.map(function (u) {
                     return '<option value="' + escapeHtml(u) + '"' + (u === it.unit ? ' selected' : '') + '>' + escapeHtml(u) + '</option>';
@@ -2528,7 +2949,6 @@
           '</div>';
       }
 
-      // Tab 5: Calendar
       function collectTasksByDate() {
         var byDate = {};
         function pushTask(iso, obj) {
@@ -2538,21 +2958,13 @@
 
         CALENDAR_WEEKS.forEach(function (w) {
           var comp = compileTasksForWeek(w.key);
-          comp.weeklyPrep.forEach(function (t) {
-            pushTask(t.dateIso, { id: t.id, text: t.text, kind: 'prep' });
-          });
-          comp.nightBefore.forEach(function (t) {
-            pushTask(t.dateIso, { id: t.id, text: t.text, kind: 'night' });
-          });
-          comp.dayOf.forEach(function (t) {
-            pushTask(t.dateIso, { id: t.id, text: t.text, kind: 'dayof' });
-          });
+          comp.weeklyPrep.forEach(function (t) { pushTask(t.dateIso, { id: t.id, text: t.text, kind: 'prep' }); });
+          comp.nightBefore.forEach(function (t) { pushTask(t.dateIso, { id: t.id, text: t.text, kind: 'night' }); });
+          comp.dayOf.forEach(function (t) { pushTask(t.dateIso, { id: t.id, text: t.text, kind: 'dayof' }); });
         });
 
         state.manualTasks.forEach(function (m) {
-          if (m.dateIso) {
-            pushTask(m.dateIso, { id: m.id, text: m.text, kind: 'manual' });
-          }
+          if (m.dateIso) pushTask(m.dateIso, { id: m.id, text: m.text, kind: 'manual' });
         });
 
         return byDate;
@@ -2638,7 +3050,6 @@
         }
       }
 
-      // Tab 6: Settings
       function renderSettings() {
         var container = document.getElementById('settingsContainer');
         if (!container) return;
@@ -2739,14 +3150,14 @@
           '</div>';
       }
 
-      // Recipe Modals
       function openViewRecipeModal(recipeId) {
         var rec = state.recipes.find(function (r) { return r.id === recipeId; });
         if (!rec) return;
 
         document.getElementById('detailRecipeTitle').textContent = rec.title;
-        var detailNutrients = normalizeNutrientsList(rec.nutrients, rec.title, rec.ingredients);
-        var pTag = normalizeProteinTag(rec.proteinTag, rec.title, rec.ingredients);
+        var allIngs = getAllIngredientsFromRecipe(rec);
+        var detailNutrients = normalizeNutrientsList(rec.nutrients, rec.title, allIngs);
+        var pTag = normalizeProteinTag(rec.proteinTag, rec.title, allIngs);
         var detailNutrientBadges = detailNutrients.map(function (nt) {
           var cls = nt === 'Fibre' ? 'pill-primary' : (nt === 'Carb' ? 'pill-honey' : 'pill-terracotta');
           return '<span class="pill ' + cls + '">' + escapeHtml(nt) + '</span>';
@@ -2756,10 +3167,23 @@
           '<span class="pill pill-primary">' + escapeHtml(rec.category) + '</span>' +
           '<span class="pill">' + escapeHtml(rec.mealType) + '</span>' +
           (!isNeutralProteinTag(pTag) ? '<span class="pill ' + getProteinPillClass(pTag) + '">' + escapeHtml(pTag) + '</span>' : '') +
+          (rec.freezerFriendly ? '<span class="pill pill-cornflower">&#10052;&#65039; Freezer-Friendly</span>' : '') +
           detailNutrientBadges;
 
-        var ingsHtml = (rec.ingredients || []).map(function (i) {
-          return '<li>' + escapeHtml(i.name) + ' &mdash; <strong>' + escapeHtml(i.qty) + ' ' + escapeHtml(i.unit) + '</strong> (' + escapeHtml(i.category) + ')</li>';
+        var sections = Array.isArray(rec.ingredientSections) && rec.ingredientSections.length > 0
+          ? rec.ingredientSections
+          : [{ name: 'Main Ingredients', items: allIngs }];
+
+        var ingSectionsHtml = sections.map(function (sec) {
+          var itemsHtml = (Array.isArray(sec.items) ? sec.items : []).map(function (i) {
+            return '<li>' + escapeHtml(i.name) + ' &mdash; <strong>' + escapeHtml(i.qty) + ' ' + escapeHtml(i.unit) + '</strong> (' + escapeHtml(i.category) + ')</li>';
+          }).join('');
+          return (
+            '<div style="margin-bottom:10px;">' +
+              '<div class="ing-section-title-detail">' + escapeHtml(sec.name || 'Ingredients') + '</div>' +
+              '<ul style="padding-left:18px;font-size:0.86rem;margin:4px 0;">' + (itemsHtml || '<li>None listed</li>') + '</ul>' +
+            '</div>'
+          );
         }).join('');
 
         var stepsHtml = (rec.instructions || []).map(function (s) {
@@ -2770,12 +3194,25 @@
           return '<li><strong>[' + escapeHtml(p.window) + ']</strong> ' + escapeHtml(p.text) + '</li>';
         }).join('');
 
+        var freezerBoxHtml = rec.freezerFriendly
+          ? '<div class="dinner-tip-box" style="margin-bottom:12px;background:var(--cornflower-soft);border-color:var(--cornflower-border);color:#2D4454;"><strong>&#10052;&#65039; Freezer Batch-Prep Note:</strong> ' + escapeHtml(rec.freezerNote || 'Batch prep and freeze in airtight portion containers for easy future meals.') + '</div>'
+          : '';
+
+        var recipeCardHtml = rec.recipeCardImage
+          ? '<h4 style="margin:14px 0 6px;">Recipe Card Photo (Tap to Zoom)</h4>' +
+            '<div class="recipe-card-preview-box">' +
+              '<img src="' + escapeHtml(rec.recipeCardImage) + '" alt="Recipe Card" class="recipe-card-preview-img" data-action="zoom-recipe-card" data-src="' + escapeHtml(rec.recipeCardImage) + '" />' +
+            '</div>'
+          : '';
+
         document.getElementById('detailRecipeBody').innerHTML =
           (rec.imageUrl ? '<img src="' + escapeHtml(rec.imageUrl) + '" alt="" style="width:100%;max-height:220px;object-fit:cover;border-radius:12px;margin-bottom:12px;" />' : '') +
           (rec.dinnerTip ? '<div class="dinner-tip-box" style="margin-bottom:12px;"><strong>Lunch &rarr; Dinner Tip:</strong> ' + escapeHtml(rec.dinnerTip) + '</div>' : '') +
-          '<h4 style="margin:10px 0 6px;">Ingredients</h4><ul style="padding-left:18px;font-size:0.86rem;">' + (ingsHtml || '<li>None listed</li>') + '</ul>' +
+          freezerBoxHtml +
+          '<h4 style="margin:10px 0 6px;">Ingredients</h4>' + ingSectionsHtml +
           '<h4 style="margin:12px 0 6px;">Cooking Instructions</h4><ol style="padding-left:18px;font-size:0.86rem;">' + (stepsHtml || '<li>None listed</li>') + '</ol>' +
           '<h4 style="margin:12px 0 6px;">Meal Prep Schedule</h4><ul style="padding-left:18px;font-size:0.86rem;">' + (prepHtml || '<li>None listed</li>') + '</ul>' +
+          recipeCardHtml +
           '<div style="margin-top:14px;display:flex;justify-content:flex-end;">' +
             '<button type="button" class="btn btn-primary btn-sm" data-action="edit-recipe" data-recipe-id="' + escapeHtml(rec.id) + '">Edit Recipe</button>' +
           '</div>';
@@ -2794,10 +3231,28 @@
         return (
           '<div class="dynamic-row">' +
             '<input type="text" class="control-input ing-name" placeholder="Ingredient" value="' + escapeHtml(ing ? ing.name : '') + '" style="flex:1;min-width:130px;" />' +
-            '<input type="number" class="control-input qty-input ing-qty" value="' + escapeHtml(ing ? ing.qty : 1) + '" min="0.1" step="0.1" />' +
+            '<input type="text" class="control-input qty-input ing-qty" placeholder="1/2" value="' + escapeHtml(ing ? ing.qty : '1') + '" />' +
             '<select class="control-select ing-unit">' + unitOpts + '</select>' +
             '<select class="control-select ing-cat">' + catOpts + '</select>' +
             '<button type="button" class="remove-btn" data-action="remove-dynamic-row">&times;</button>' +
+          '</div>'
+        );
+      }
+
+      function buildIngredientSectionHtml(sec) {
+        var name = (sec && sec.name) ? sec.name : 'Main Ingredients';
+        var items = (sec && Array.isArray(sec.items) && sec.items.length > 0)
+          ? sec.items
+          : [{ name: '', qty: '1', unit: state.ingredientUnits[0] || 'g', category: 'Vegetables & Fresh Produce' }];
+
+        return (
+          '<div class="ing-section-card">' +
+            '<div class="ing-section-head">' +
+              '<input type="text" class="control-input ing-section-name" placeholder="Section name (e.g., Marinade, Sauce, Broth)" value="' + escapeHtml(name) + '" style="flex:1;min-width:180px;font-weight:700;" />' +
+              '<button type="button" class="btn btn-rose btn-sm" data-action="remove-ingredient-section">Remove Section</button>' +
+            '</div>' +
+            '<div class="ing-section-items">' + items.map(buildIngredientRowHtml).join('') + '</div>' +
+            '<button type="button" class="btn btn-sm" data-action="add-row-to-section">+ Add Ingredient</button>' +
           '</div>'
         );
       }
@@ -2833,7 +3288,21 @@
         document.getElementById('editRecipeId').value = rec ? rec.id : '';
         document.getElementById('editRecipeTitle').value = rec ? rec.title : '';
         document.getElementById('editRecipeDinnerTip').value = rec ? (rec.dinnerTip || '') : '';
+        document.getElementById('editRecipeFreezerFriendly').checked = rec ? !!rec.freezerFriendly : false;
+        document.getElementById('editRecipeFreezerNote').value = rec ? (rec.freezerNote || '') : '';
         document.getElementById('editRecipeImageUrl').value = rec ? (rec.imageUrl || '') : '';
+
+        var cardUrl = rec ? (rec.recipeCardImage || '') : '';
+        document.getElementById('editRecipeCardImageUrl').value = cardUrl;
+        var cardPreviewBox = document.getElementById('editRecipeCardPreview');
+        var cardPreviewImg = document.getElementById('editRecipeCardPreviewImg');
+        if (cardUrl) {
+          cardPreviewImg.src = cardUrl;
+          cardPreviewBox.style.display = 'block';
+        } else {
+          cardPreviewImg.src = '';
+          cardPreviewBox.style.display = 'none';
+        }
 
         var mealSelect = document.getElementById('editRecipeMealType');
         var activeMeal = rec ? rec.mealType : (state.mealTypes[0] || 'Lunch / Dinner');
@@ -2847,8 +3316,9 @@
           return '<option value="' + escapeHtml(c.name) + '"' + (c.name === activeCat ? ' selected' : '') + '>' + escapeHtml(c.name) + '</option>';
         }).join('');
 
+        var allIngs = rec ? getAllIngredientsFromRecipe(rec) : [];
         var selectedNutrients = rec
-          ? normalizeNutrientsList(rec.nutrients, rec.title, rec.ingredients)
+          ? normalizeNutrientsList(rec.nutrients, rec.title, allIngs)
           : ['Fibre', 'Carb', 'Protein'];
         document.querySelectorAll('#editNutrientCheckboxes .nutrient-check').forEach(function (cb) {
           cb.checked = selectedNutrients.indexOf(cb.value) !== -1;
@@ -2856,7 +3326,7 @@
 
         var pTagSelect = document.getElementById('editRecipeProteinTag');
         var activeProtTag = rec
-          ? normalizeProteinTag(rec.proteinTag, rec.title, rec.ingredients)
+          ? normalizeProteinTag(rec.proteinTag, rec.title, allIngs)
           : (state.proteinSources[0] || 'Chicken');
         var protOpts = state.proteinSources.slice();
         if (activeProtTag && protOpts.indexOf(activeProtTag) === -1) {
@@ -2866,9 +3336,11 @@
           return '<option value="' + escapeHtml(ps) + '"' + (ps === activeProtTag ? ' selected' : '') + '>' + escapeHtml(ps) + '</option>';
         }).join('');
 
-        var ingCont = document.getElementById('editIngredientsContainer');
-        var ings = (rec && rec.ingredients && rec.ingredients.length) ? rec.ingredients : [{ name: '', qty: 200, unit: state.ingredientUnits[0] || 'g', category: 'Vegetables & Fresh Produce' }];
-        ingCont.innerHTML = ings.map(buildIngredientRowHtml).join('');
+        var secCont = document.getElementById('editIngredientSectionsContainer');
+        var sections = (rec && Array.isArray(rec.ingredientSections) && rec.ingredientSections.length > 0)
+          ? rec.ingredientSections
+          : [{ name: 'Main Ingredients', items: (allIngs.length ? allIngs : [{ name: '', qty: '1', unit: state.ingredientUnits[0] || 'g', category: 'Vegetables & Fresh Produce' }]) }];
+        secCont.innerHTML = sections.map(buildIngredientSectionHtml).join('');
 
         var stepCont = document.getElementById('editInstructionsContainer');
         var steps = (rec && rec.instructions && rec.instructions.length) ? rec.instructions : [''];
@@ -2884,6 +3356,7 @@
       function closeModals() {
         document.getElementById('recipeDetailModal').classList.remove('open');
         document.getElementById('recipeEditModal').classList.remove('open');
+        document.getElementById('recipeCardLightbox').classList.remove('open');
       }
 
       function renderApp() {
@@ -2896,7 +3369,6 @@
         else if (activeTab === 'settings') renderSettings();
       }
 
-      // Event Delegation
       document.addEventListener('click', function (e) {
         var tabBtn = e.target.closest('[data-tab]');
         if (tabBtn) {
@@ -2904,7 +3376,7 @@
           return;
         }
 
-        if (e.target.classList.contains('modal-backdrop')) {
+        if (e.target.classList.contains('modal-backdrop') || e.target.id === 'recipeCardLightbox' || e.target.id === 'lightboxImg') {
           closeModals();
           return;
         }
@@ -2940,22 +3412,16 @@
           }
 
           var nextPlan = {};
-          // 1. Breakfast randomization: unconditional random selection per day (never counted toward lunch quotas)
           var breakfasts = state.recipes.filter(function (r) { return r.mealType === 'Breakfast'; });
-
-          // 2. Lunch / Dinner mains ONLY (excludes Breakfast and excludes Snack / Side bases)
-          var lunchMains = state.recipes.filter(function (r) {
-            return r.mealType === 'Lunch / Dinner';
-          });
+          var lunchMains = state.recipes.filter(function (r) { return r.mealType === 'Lunch / Dinner'; });
           var neutralSides = state.recipes.filter(function (r) {
-            return r.mealType !== 'Breakfast' && isNeutralProteinTag(normalizeProteinTag(r.proteinTag, r.title, r.ingredients));
+            return r.mealType !== 'Breakfast' && isNeutralProteinTag(normalizeProteinTag(r.proteinTag, r.title, getAllIngredientsFromRecipe(r)));
           });
 
           var monToSatDays = DAYS_TEMPLATE.filter(function (d) {
             return d.key !== 'Sunday' && getDayArchetype(d.key) !== 'Special Indian Feast';
           });
 
-          // Exact 6-slot quota for Mon-Sat lunches: 2 Chicken, 1 Fish, 1 Prawn, 2 Lentil / Soya / Paneer
           var targetQuotas = shuffleArray([
             'Chicken',
             'Chicken',
@@ -2977,7 +3443,7 @@
               tried[pBucket] = true;
 
               var hasCatMatch = lunchMains.some(function (r) {
-                var tag = normalizeProteinTag(r.proteinTag, r.title, r.ingredients);
+                var tag = normalizeProteinTag(r.proteinTag, r.title, getAllIngredientsFromRecipe(r));
                 return r.category === arch && getRandomizerQuotaBucket(tag) === pBucket;
               });
               if (hasCatMatch) {
@@ -3004,13 +3470,11 @@
             var dayItems = [];
             var arch = getDayArchetype(d.key);
 
-            // Step A: Unconditional random Breakfast per day
             if (breakfasts.length > 0) {
               var bfChoice = pickRandom(breakfasts);
               if (bfChoice) dayItems.push(bfChoice.id);
             }
 
-            // Step B: Select Lunch Main matching day category + assigned Mon-Sat protein quota (or Sunday Feast)
             var primaryDish = null;
             if (d.key === 'Sunday' || arch === 'Special Indian Feast') {
               var sunPool = lunchMains.filter(function (r) { return r.category === arch; });
@@ -3018,13 +3482,13 @@
             } else {
               var reqBucket = assignedSlots[d.key];
               var exactMatches = lunchMains.filter(function (r) {
-                var tag = normalizeProteinTag(r.proteinTag, r.title, r.ingredients);
+                var tag = normalizeProteinTag(r.proteinTag, r.title, getAllIngredientsFromRecipe(r));
                 return r.category === arch && getRandomizerQuotaBucket(tag) === reqBucket;
               });
               var fallbackPool = exactMatches.length > 0
                 ? exactMatches
                 : lunchMains.filter(function (r) {
-                    var tag = normalizeProteinTag(r.proteinTag, r.title, r.ingredients);
+                    var tag = normalizeProteinTag(r.proteinTag, r.title, getAllIngredientsFromRecipe(r));
                     return getRandomizerQuotaBucket(tag) === reqBucket;
                   });
               var unusedPool = fallbackPool.filter(function (r) { return !usedLunchIds[r.id]; });
@@ -3035,10 +3499,8 @@
               dayItems.push(primaryDish.id);
               usedLunchIds[primaryDish.id] = true;
 
-              // Step C: Nutrient completion (Carb, Fibre, Protein) using ONLY neutral ('None') sides
-              // so Mon-Sat protein counts remain strictly 2 Chicken, 1 Fish, 1 Prawn, 2 Lentil/Soya/Paneer.
               var covered = {};
-              normalizeNutrientsList(primaryDish.nutrients, primaryDish.title, primaryDish.ingredients).forEach(function (nt) {
+              normalizeNutrientsList(primaryDish.nutrients, primaryDish.title, getAllIngredientsFromRecipe(primaryDish)).forEach(function (nt) {
                 covered[nt] = true;
               });
 
@@ -3049,33 +3511,21 @@
                 guard += 1;
                 var candidates = neutralSides.filter(function (cand) {
                   if (dayItems.indexOf(cand.id) !== -1) return false;
-                  var cNuts = normalizeNutrientsList(cand.nutrients, cand.title, cand.ingredients);
+                  var cNuts = normalizeNutrientsList(cand.nutrients, cand.title, getAllIngredientsFromRecipe(cand));
                   return missing.some(function (m) { return cNuts.indexOf(m) !== -1; });
                 });
-
                 if (candidates.length === 0) break;
-
                 candidates.sort(function (a, b) {
-                  var aNuts = normalizeNutrientsList(a.nutrients, a.title, a.ingredients);
-                  var bNuts = normalizeNutrientsList(b.nutrients, b.title, b.ingredients);
+                  var aNuts = normalizeNutrientsList(a.nutrients, a.title, getAllIngredientsFromRecipe(a));
+                  var bNuts = normalizeNutrientsList(b.nutrients, b.title, getAllIngredientsFromRecipe(b));
                   var aScore = missing.filter(function (m) { return aNuts.indexOf(m) !== -1; }).length;
                   var bScore = missing.filter(function (m) { return bNuts.indexOf(m) !== -1; }).length;
                   return bScore - aScore;
                 });
-
-                var topScore = missing.filter(function (m) {
-                  return normalizeNutrientsList(candidates[0].nutrients, candidates[0].title, candidates[0].ingredients).indexOf(m) !== -1;
-                }).length;
-                var bestMatches = candidates.filter(function (c) {
-                  var cNuts = normalizeNutrientsList(c.nutrients, c.title, c.ingredients);
-                  return missing.filter(function (m) { return cNuts.indexOf(m) !== -1; }).length === topScore;
-                });
-
-                var pickedSide = pickRandom(bestMatches);
+                var pickedSide = pickRandom(candidates.slice(0, 2));
                 if (!pickedSide) break;
-
                 dayItems.push(pickedSide.id);
-                normalizeNutrientsList(pickedSide.nutrients, pickedSide.title, pickedSide.ingredients).forEach(function (nt) {
+                normalizeNutrientsList(pickedSide.nutrients, pickedSide.title, getAllIngredientsFromRecipe(pickedSide)).forEach(function (nt) {
                   covered[nt] = true;
                 });
                 missing = ALL_NUTRIENT_TYPES.filter(function (nt) { return !covered[nt]; });
@@ -3110,8 +3560,31 @@
           showToast('Recipe removed');
         } else if (action === 'close-modals') {
           closeModals();
-        } else if (action === 'add-edit-ingredient') {
-          document.getElementById('editIngredientsContainer').insertAdjacentHTML('beforeend', buildIngredientRowHtml(null));
+        } else if (action === 'zoom-recipe-card') {
+          var zSrc = actEl.getAttribute('data-src');
+          if (zSrc) {
+            document.getElementById('lightboxImg').src = zSrc;
+            document.getElementById('recipeCardLightbox').classList.add('open');
+          }
+        } else if (action === 'remove-edit-card-image') {
+          document.getElementById('editRecipeCardImageUrl').value = '';
+          document.getElementById('editRecipeCardPreviewImg').src = '';
+          document.getElementById('editRecipeCardPreview').style.display = 'none';
+        } else if (action === 'add-edit-ingredient-section') {
+          document.getElementById('editIngredientSectionsContainer').insertAdjacentHTML('beforeend', buildIngredientSectionHtml({ name: 'Sauce / Marinade', items: [] }));
+        } else if (action === 'remove-ingredient-section') {
+          var allSecCards = document.querySelectorAll('#editIngredientSectionsContainer .ing-section-card');
+          if (allSecCards.length <= 1) {
+            showToast('Keep at least one ingredient section');
+            return;
+          }
+          var secCard = actEl.closest('.ing-section-card');
+          if (secCard) secCard.remove();
+        } else if (action === 'add-row-to-section') {
+          var parentCard = actEl.closest('.ing-section-card');
+          if (parentCard) {
+            parentCard.querySelector('.ing-section-items').insertAdjacentHTML('beforeend', buildIngredientRowHtml(null));
+          }
         } else if (action === 'add-edit-instruction') {
           document.getElementById('editInstructionsContainer').insertAdjacentHTML('beforeend', buildInstructionRowHtml(''));
         } else if (action === 'add-edit-prep') {
@@ -3147,7 +3620,7 @@
           renderApp();
         } else if (action === 'add-quick-shop') {
           var qName = document.getElementById('quickShopName').value.trim();
-          var qQty = Number(document.getElementById('quickShopQty').value) || 1;
+          var qQty = document.getElementById('quickShopQty').value.trim() || '1';
           var qUnit = document.getElementById('quickShopUnit').value || 'packs';
           var qCat = document.getElementById('quickShopCat').value || 'Provisions & Pantry';
           if (!qName) return;
@@ -3162,7 +3635,7 @@
           document.getElementById('quickShopName').value = '';
           saveState();
           renderGrocery();
-          showToast('Added to list');
+          showToast('Added to shopping list');
         } else if (action === 'delete-quick-shop') {
           var qk = actEl.getAttribute('data-item-key');
           state.quickShopItems[selectedWeekKey] = (state.quickShopItems[selectedWeekKey] || []).filter(function (i) { return i.key !== qk; });
@@ -3298,33 +3771,45 @@
             renderSettings();
           }
         } else if (action === 'export-backup') {
-          var blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+          var dataStr = JSON.stringify(state, null, 2);
+          var blob = new Blob([dataStr], { type: 'application/json' });
           var url = URL.createObjectURL(blob);
           var a = document.createElement('a');
           a.href = url;
           a.download = 'prepflow7-backup-' + TODAY_ISO + '.json';
+          document.body.appendChild(a);
           a.click();
+          document.body.removeChild(a);
           URL.revokeObjectURL(url);
+          showToast('Backup exported');
         }
       });
 
       document.addEventListener('change', function (e) {
         var target = e.target;
+        if (!target) return;
+
         if (target.id === 'weekSelector') {
           selectedWeekKey = target.value;
           renderApp();
           return;
         }
-        if (target.id === 'recipeMealTypeFilter' || target.id === 'recipeCategoryFilter' || target.id === 'recipeProteinFilter') {
+        if (target.id === 'recipeMealTypeFilter' || target.id === 'recipeCategoryFilter' || target.id === 'recipeProteinFilter' || target.id === 'recipeFreezerFilter') {
           renderRecipes();
           return;
         }
         if (target.id === 'editRecipeImageFile' && target.files && target.files[0]) {
-          var reader = new FileReader();
-          reader.onload = function (ev) {
-            document.getElementById('editRecipeImageUrl').value = ev.target.result || '';
-          };
-          reader.readAsDataURL(target.files[0]);
+          compressImageFileToDataUrl(target.files[0], 900, function (dataUrl) {
+            document.getElementById('editRecipeImageUrl').value = dataUrl;
+          });
+          return;
+        }
+        if (target.id === 'editRecipeCardImageFile' && target.files && target.files[0]) {
+          compressImageFileToDataUrl(target.files[0], 1100, function (dataUrl) {
+            document.getElementById('editRecipeCardImageUrl').value = dataUrl;
+            document.getElementById('editRecipeCardPreviewImg').src = dataUrl;
+            document.getElementById('editRecipeCardPreview').style.display = 'block';
+          });
           return;
         }
         if (target.id === 'importBackupInput' && target.files && target.files[0]) {
@@ -3364,7 +3849,7 @@
           var qKey = target.getAttribute('data-item-key');
           if (!state.groceryOverrides[selectedWeekKey]) state.groceryOverrides[selectedWeekKey] = {};
           if (!state.groceryOverrides[selectedWeekKey][qKey]) state.groceryOverrides[selectedWeekKey][qKey] = {};
-          state.groceryOverrides[selectedWeekKey][qKey].qty = Number(target.value) || 0;
+          state.groceryOverrides[selectedWeekKey][qKey].qty = target.value.trim();
           saveState();
         } else if (action === 'change-grocery-unit') {
           var uKey = target.getAttribute('data-item-key');
@@ -3384,17 +3869,16 @@
         if (e.target && e.target.id === 'recipeSearchInput') {
           renderRecipes();
         }
-      });
-
-      document.addEventListener('keydown', function (e) {
-        if (e.key === 'Enter' && e.target && e.target.id === 'newProteinSourceInput') {
-          e.preventDefault();
-          var psVal = e.target.value.trim();
-          if (psVal && state.proteinSources.indexOf(psVal) === -1) {
-            state.proteinSources.push(psVal);
-            saveState();
-            renderSettings();
-            showToast('Added protein source: ' + psVal);
+        if (e.target && e.target.id === 'editRecipeCardImageUrl') {
+          var val = e.target.value.trim();
+          var box = document.getElementById('editRecipeCardPreview');
+          var img = document.getElementById('editRecipeCardPreviewImg');
+          if (val) {
+            img.src = val;
+            box.style.display = 'block';
+          } else {
+            img.src = '';
+            box.style.display = 'none';
           }
         }
       });
@@ -3409,22 +3893,35 @@
         var category = document.getElementById('editRecipeCategory').value;
         var proteinTag = document.getElementById('editRecipeProteinTag').value || 'None / Neutral Side';
         var dinnerTip = document.getElementById('editRecipeDinnerTip').value.trim();
+        var freezerFriendly = !!document.getElementById('editRecipeFreezerFriendly').checked;
+        var freezerNote = document.getElementById('editRecipeFreezerNote').value.trim();
         var imageUrl = document.getElementById('editRecipeImageUrl').value.trim();
+        var recipeCardImage = document.getElementById('editRecipeCardImageUrl').value.trim();
 
         var checkedNutrients = Array.from(document.querySelectorAll('#editNutrientCheckboxes .nutrient-check:checked'))
           .map(function (cb) { return cb.value; });
         var nutrients = checkedNutrients.length > 0 ? checkedNutrients : ['Fibre', 'Carb', 'Protein'];
 
-        var ingredients = Array.from(document.querySelectorAll('#editIngredientsContainer .dynamic-row'))
-          .map(function (row) {
-            return {
-              name: row.querySelector('.ing-name').value.trim(),
-              qty: Number(row.querySelector('.ing-qty').value) || 1,
-              unit: row.querySelector('.ing-unit').value,
-              category: row.querySelector('.ing-cat').value
-            };
-          })
-          .filter(function (i) { return i.name; });
+        var ingredientSections = Array.from(document.querySelectorAll('#editIngredientSectionsContainer .ing-section-card'))
+          .map(function (secCard) {
+            var secName = secCard.querySelector('.ing-section-name').value.trim() || 'Main Ingredients';
+            var items = Array.from(secCard.querySelectorAll('.dynamic-row'))
+              .map(function (row) {
+                return {
+                  name: row.querySelector('.ing-name').value.trim(),
+                  qty: row.querySelector('.ing-qty').value.trim() || '1',
+                  unit: row.querySelector('.ing-unit').value,
+                  category: row.querySelector('.ing-cat').value
+                };
+              })
+              .filter(function (i) { return i.name; });
+            return { name: secName, items: items };
+          });
+
+        var flatIngredients = [];
+        ingredientSections.forEach(function (sec) {
+          sec.items.forEach(function (it) { flatIngredients.push(it); });
+        });
 
         var instructions = Array.from(document.querySelectorAll('#editInstructionsContainer .step-text'))
           .map(function (inp) { return inp.value.trim(); })
@@ -3447,9 +3944,13 @@
           category: category,
           nutrients: nutrients,
           proteinTag: proteinTag,
+          freezerFriendly: freezerFriendly,
+          freezerNote: freezerNote,
           dinnerTip: dinnerTip,
           imageUrl: imageUrl,
-          ingredients: ingredients,
+          recipeCardImage: recipeCardImage,
+          ingredients: flatIngredients,
+          ingredientSections: ingredientSections,
           instructions: instructions,
           prepTasks: prepTasks
         };
@@ -3467,7 +3968,6 @@
         showToast('Recipe saved');
       });
 
-      // Handle ?tab= deep link safely
       try {
         var params = new URLSearchParams(window.location.search || '');
         var initTab = params.get('tab');
@@ -3479,7 +3979,13 @@
       } catch (err) {
         renderApp();
       }
-    })();
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', bootPrepFlow);
+    } else {
+      bootPrepFlow();
+    }
   </script>
 </body>
 </html>
